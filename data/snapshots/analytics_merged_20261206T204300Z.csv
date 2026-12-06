@@ -1,0 +1,364 @@
+canonical_slug,team_display,conference,ncaa_team,ncaa_conference,net_rank,wab_rank,wab,q1_w,q1_l,q2_w,q2_l,q3_w,q3_l,q4_w,q4_l,bart_team,bart_conference,bart_rank,barthag,present_in_ncaa,present_in_bart
+abilene-christian,Abilene Christian,UAC,,,,,,,,,,,,,,Abilene Christian,UAC,68,0.8145951056361302,0,1
+air-force,Air Force,MWC,,,,,,,,,,,,,,Air Force,MWC,194,0.40025563712939716,0,1
+akron,Akron,MAC,,,,,,,,,,,,,,Akron,MAC,189,0.4236713790043719,0,1
+alabama,Alabama,SEC,,,,,,,,,,,,,,Alabama,SEC,36,0.9311677066543089,0,1
+alabama-a-and-m,Alabama A&M,SWAC,,,,,,,,,,,,,,Alabama A&M,SWAC,267,0.21145555114089168,0,1
+alabama-state,Alabama St.,SWAC,,,,,,,,,,,,,,Alabama St.,SWAC,320,0.1191702164773473,0,1
+albany,Albany,AE,,,,,,,,,,,,,,Albany,AE,240,0.2608638929176669,0,1
+alcorn-state,Alcorn St.,SWAC,,,,,,,,,,,,,,Alcorn St.,SWAC,358,0.03582297719604957,0,1
+american,American,Pat,,,,,,,,,,,,,,American,Pat,318,0.12011694812230252,0,1
+appalachian-state,Appalachian St.,SB,,,,,,,,,,,,,,Appalachian St.,SB,143,0.5469155326765727,0,1
+arizona,Arizona,B12,,,,,,,,,,,,,,Arizona,B12,74,0.7981634516151629,0,1
+arizona-state,Arizona St,B12,,,,,,,,,,,,,,Arizona St.,B12,30,0.9463570246818418,0,1
+arkansas,Arkansas,SEC,,,,,,,,,,,,,,Arkansas,SEC,87,0.7530074403477588,0,1
+arkansas-pine-bluff,Arkansas Pine Bluff,SWAC,,,,,,,,,,,,,,Arkansas Pine Bluff,SWAC,322,0.11463457924007592,0,1
+arkansas-state,Arkansas St.,SB,,,,,,,,,,,,,,Arkansas St.,SB,183,0.43965756909961573,0,1
+army-west-point,Army West Point,Pat,,,,,,,,,,,,,,Army,Pat,125,0.6496392737739135,0,1
+auburn,Auburn,SEC,,,,,,,,,,,,,,Auburn,SEC,52,0.8798824264047868,0,1
+austin-peay,Austin Peay,UAC,,,,,,,,,,,,,,Austin Peay,UAC,163,0.49537826592734185,0,1
+ball-state,Ball St.,MAC,,,,,,,,,,,,,,Ball St.,MAC,130,0.620679086578929,0,1
+baylor,Baylor,B12,,,,,,,,,,,,,,Baylor,B12,21,0.971538364708392,0,1
+bellarmine,Bellarmine,ASun,,,,,,,,,,,,,,Bellarmine,ASun,351,0.04600531229439684,0,1
+belmont,Belmont,MVC,,,,,,,,,,,,,,Belmont,MVC,156,0.5084011498177852,0,1
+bethune-cookman,Bethune Cookman,SWAC,,,,,,,,,,,,,,Bethune Cookman,SWAC,276,0.19225698348943582,0,1
+binghamton,Binghamton,AE,,,,,,,,,,,,,,Binghamton,AE,176,0.44872439842963896,0,1
+boise-state,Boise St.,P12,,,,,,,,,,,,,,Boise St.,P12,177,0.4472871781751188,0,1
+boston-college,Boston College,ACC,,,,,,,,,,,,,,Boston College,ACC,180,0.4411196361711812,0,1
+boston-university,Boston University,Pat,,,,,,,,,,,,,,Boston University,Pat,328,0.10025562305937057,0,1
+bowling-green,Bowling Green,MAC,,,,,,,,,,,,,,Bowling Green,MAC,221,0.3064836273396275,0,1
+bradley,Bradley,MVC,,,,,,,,,,,,,,Bradley,MVC,186,0.43353947534966136,0,1
+brown,Brown,Ivy,,,,,,,,,,,,,,Brown,Ivy,244,0.2554699760774314,0,1
+bryant,Bryant,AE,,,,,,,,,,,,,,Bryant,AE,192,0.4079846513107014,0,1
+bucknell,Bucknell,Pat,,,,,,,,,,,,,,Bucknell,Pat,250,0.24381522245598036,0,1
+buffalo,Buffalo,MAC,,,,,,,,,,,,,,Buffalo,MAC,283,0.1826288593635592,0,1
+butler,Butler,BE,,,,,,,,,,,,,,Butler,BE,44,0.9036225072142312,0,1
+byu,BYU,B12,,,,,,,,,,,,,,BYU,B12,42,0.9066267940588544,0,1
+ca-baptist,CA Baptist,BW,,,,,,,,,,,,,,Cal Baptist,BW,132,0.5923493811525079,0,1
+cal-poly,Cal Poly,BW,,,,,,,,,,,,,,Cal Poly,BW,303,0.14259458819634654,0,1
+cal-state-bakersfield,Cal St. Bakersfield,BW,,,,,,,,,,,,,,Cal St. Bakersfield,BW,313,0.12949816624632515,0,1
+cal-state-fullerton,Cal St. Fullerton,BW,,,,,,,,,,,,,,Cal St. Fullerton,BW,282,0.18640447908479443,0,1
+cal-state-northridge,Cal St. Northridge,BW,,,,,,,,,,,,,,Cal St. Northridge,BW,256,0.2295263827384089,0,1
+california,California,ACC,,,,,,,,,,,,,,California,ACC,35,0.9327365224313471,0,1
+campbell,Campbell,CAA,,,,,,,,,,,,,,Campbell,CAA,305,0.1389415687747989,0,1
+canisius,Canisius,Metro,,,,,,,,,,,,,,Canisius,Metro,277,0.1891606618582362,0,1
+central-arkansas,Central Arkansas,UAC,,,,,,,,,,,,,,Central Arkansas,UAC,191,0.41422296250903873,0,1
+central-connecticut,Central Connecticut,NEC,,,,,,,,,,,,,,Central Connecticut,NEC,356,0.04068232548608304,0,1
+central-michigan,Central Michigan,MAC,,,,,,,,,,,,,,Central Michigan,MAC,294,0.16144681831401536,0,1
+charleston,Charleston,CAA,,,,,,,,,,,,,,Charleston,CAA,234,0.2700367982743665,0,1
+charleston-southern,Charleston Southern,BSth,,,,,,,,,,,,,,Charleston Southern,BSth,359,0.03153532223238611,0,1
+charlotte,Charlotte,Amer,,,,,,,,,,,,,,Charlotte,Amer,228,0.2885046259909932,0,1
+chattanooga,Chattanooga,SC,,,,,,,,,,,,,,Chattanooga,SC,179,0.44295948685160064,0,1
+chicago-state,Chicago St.,NEC,,,,,,,,,,,,,,Chicago St.,NEC,360,0.030673568949218796,0,1
+cincinnati,Cincinnati,B12,,,,,,,,,,,,,,Cincinnati,B12,121,0.6626686891603557,0,1
+clemson,Clemson,ACC,,,,,,,,,,,,,,Clemson,ACC,33,0.934088014533384,0,1
+cleveland-state,Cleveland St.,Horz,,,,,,,,,,,,,,Cleveland St.,Horz,272,0.1960008725550791,0,1
+coastal-carolina,Coastal Carolina,SB,,,,,,,,,,,,,,Coastal Carolina,SB,137,0.5702932756040958,0,1
+colgate,Colgate,Pat,,,,,,,,,,,,,,Colgate,Pat,340,0.07968903685241954,0,1
+colorado,Colorado,B12,,,,,,,,,,,,,,Colorado,B12,39,0.9141783614592692,0,1
+colorado-state,Colorado St.,P12,,,,,,,,,,,,,,Colorado St.,P12,89,0.7495354198538132,0,1
+columbia,Columbia,Ivy,,,,,,,,,,,,,,Columbia,Ivy,54,0.8713713233240737,0,1
+coppin-state,Coppin St.,MEAC,,,,,,,,,,,,,,Coppin St.,MEAC,339,0.08040069032288129,0,1
+cornell,Cornell,Ivy,,,,,,,,,,,,,,Cornell,Ivy,297,0.1557077329763465,0,1
+creighton,Creighton,BE,,,,,,,,,,,,,,Creighton,BE,77,0.7892892091878139,0,1
+dartmouth,Dartmouth,Ivy,,,,,,,,,,,,,,Dartmouth,Ivy,270,0.2003185912485709,0,1
+davidson,Davidson,A10,,,,,,,,,,,,,,Davidson,A10,85,0.7625402203688522,0,1
+dayton,Dayton,A10,,,,,,,,,,,,,,Dayton,A10,135,0.5766801326853096,0,1
+delaware,Delaware,CUSA,,,,,,,,,,,,,,Delaware,CUSA,218,0.31122102876869917,0,1
+delaware-state,Delaware St.,MEAC,,,,,,,,,,,,,,Delaware St.,MEAC,345,0.06914368606983019,0,1
+denver,Denver,WCC,,,,,,,,,,,,,,Denver,WCC,301,0.14561521429456323,0,1
+depaul,DePaul,BE,,,,,,,,,,,,,,DePaul,BE,115,0.6776587883289772,0,1
+detroit-mercy,Detroit Mercy,Horz,,,,,,,,,,,,,,Detroit Mercy,Horz,239,0.26346988336588095,0,1
+drake,Drake,MVC,,,,,,,,,,,,,,Drake,MVC,207,0.3406211201320458,0,1
+drexel,Drexel,CAA,,,,,,,,,,,,,,Drexel,CAA,155,0.5105802341757084,0,1
+duke,Duke,ACC,,,,,,,,,,,,,,Duke,ACC,11,0.9873255865150173,0,1
+duquesne,Duquesne,A10,,,,,,,,,,,,,,Duquesne,A10,145,0.5452004481455928,0,1
+east-carolina,East Carolina,Amer,,,,,,,,,,,,,,East Carolina,Amer,243,0.25605312695839294,0,1
+east-tennessee-state,East Tennessee St.,SC,,,,,,,,,,,,,,East Tennessee St.,SC,138,0.5580936744633854,0,1
+east-texas-a-and-m,East Texas A&M,Slnd,,,,,,,,,,,,,,East Texas A&M,Slnd,211,0.3298755582468835,0,1
+eastern-illinois,Eastern Illinois,OVC,,,,,,,,,,,,,,Eastern Illinois,OVC,310,0.13135077041884752,0,1
+e-kentucky,Eastern Kentucky,UAC,,,,,,,,,,,,,,Eastern Kentucky,UAC,161,0.49666337663624405,0,1
+eastern-michigan,Eastern Michigan,MAC,,,,,,,,,,,,,,Eastern Michigan,MAC,197,0.38632616543466136,0,1
+eastern-washington,Eastern Washington,BSky,,,,,,,,,,,,,,Eastern Washington,BSky,165,0.4891253473081971,0,1
+elon,Elon,CAA,,,,,,,,,,,,,,Elon,CAA,154,0.5161919477907739,0,1
+evansville,Evansville,MVC,,,,,,,,,,,,,,Evansville,MVC,344,0.07386398976800122,0,1
+fairfield,Fairfield,Metro,,,,,,,,,,,,,,Fairfield,Metro,56,0.8662799985083779,0,1
+fdu,FDU,NEC,,,,,,,,,,,,,,Fairleigh Dickinson,NEC,201,0.37301397365429634,0,1
+fiu,FIU,CUSA,,,,,,,,,,,,,,FIU,CUSA,235,0.26930166816858997,0,1
+florida,Florida,SEC,,,,,,,,,,,,,,Florida,SEC,53,0.8729266561937955,0,1
+florida-a-and-m,Florida A&M,SWAC,,,,,,,,,,,,,,Florida A&M,SWAC,334,0.0872435732966444,0,1
+florida-atlantic,Florida Atlantic,Amer,,,,,,,,,,,,,,Florida Atlantic,Amer,184,0.43703159255692453,0,1
+florida-gulf-coast,Florida Gulf Coast,ASun,,,,,,,,,,,,,,Florida Gulf Coast,ASun,119,0.667927401789692,0,1
+florida-state,Florida St.,ACC,,,,,,,,,,,,,,Florida St.,ACC,43,0.9044301899921345,0,1
+fordham,Fordham,A10,,,,,,,,,,,,,,Fordham,A10,226,0.29716729098669903,0,1
+fresno-state,Fresno St.,P12,,,,,,,,,,,,,,Fresno St.,P12,109,0.7065278820878151,0,1
+furman,Furman,SC,,,,,,,,,,,,,,Furman,SC,158,0.5006293471848845,0,1
+gardner-webb,Gardner Webb,BSth,,,,,,,,,,,,,,Gardner Webb,BSth,355,0.041695757170815174,0,1
+george-mason,George Mason,A10,,,,,,,,,,,,,,George Mason,A10,102,0.719247087919647,0,1
+george-washington,George Washington,A10,,,,,,,,,,,,,,George Washington,A10,120,0.6677954566424215,0,1
+georgetown,Georgetown,BE,,,,,,,,,,,,,,Georgetown,BE,95,0.7338283671972631,0,1
+georgia,Georgia,SEC,,,,,,,,,,,,,,Georgia,SEC,49,0.8947439559663717,0,1
+georgia-southern,Georgia Southern,SB,,,,,,,,,,,,,,Georgia Southern,SB,215,0.31800148902732506,0,1
+georgia-state,Georgia St.,SB,,,,,,,,,,,,,,Georgia St.,SB,327,0.10265599631693428,0,1
+georgia-tech,Georgia Tech,ACC,,,,,,,,,,,,,,Georgia Tech,ACC,86,0.7566991905817786,0,1
+gonzaga,Gonzaga,P12,,,,,,,,,,,,,,Gonzaga,P12,82,0.7708492444344337,0,1
+grambling-state,Grambling St.,SWAC,,,,,,,,,,,,,,Grambling St.,SWAC,287,0.17242018378935642,0,1
+grand-canyon,Grand Canyon,MWC,,,,,,,,,,,,,,Grand Canyon,MWC,93,0.7358346465124379,0,1
+green-bay,Green Bay,Horz,,,,,,,,,,,,,,Green Bay,Horz,71,0.8036893296752926,0,1
+hampton,Hampton,CAA,,,,,,,,,,,,,,Hampton,CAA,258,0.22820403334183084,0,1
+harvard,Harvard,Ivy,,,,,,,,,,,,,,Harvard,Ivy,58,0.8570916941077629,0,1
+hawaii,Hawaii,MWC,,,,,,,,,,,,,,Hawaii,MWC,178,0.44362788398659914,0,1
+high-point,High Point,BSth,,,,,,,,,,,,,,High Point,BSth,96,0.7299509209336748,0,1
+hofstra,Hofstra,CAA,,,,,,,,,,,,,,Hofstra,CAA,198,0.3832089690323087,0,1
+holy-cross,Holy Cross,Pat,,,,,,,,,,,,,,Holy Cross,Pat,225,0.3000241442098266,0,1
+houston,Houston,B12,,,,,,,,,,,,,,Houston,B12,60,0.8502769446096888,0,1
+houston-christian,Houston Christian,Slnd,,,,,,,,,,,,,,Houston Christian,Slnd,331,0.09288255923774864,0,1
+howard,Howard,MEAC,,,,,,,,,,,,,,Howard,MEAC,196,0.39284776148139483,0,1
+idaho,Idaho,BSky,,,,,,,,,,,,,,Idaho,BSky,100,0.7239792454852996,0,1
+idaho-state,Idaho St.,BSky,,,,,,,,,,,,,,Idaho St.,BSky,169,0.4778005922858841,0,1
+illinois,Illinois,B10,,,,,,,,,,,,,,Illinois,B10,16,0.9779527620991583,0,1
+illinois-chicago,Illinois Chicago,MVC,,,,,,,,,,,,,,Illinois Chicago,MVC,111,0.6920030136366864,0,1
+illinois-state,Illinois St.,MVC,,,,,,,,,,,,,,Illinois St.,MVC,67,0.8157510122999928,0,1
+incarnate-word,Incarnate Word,Slnd,,,,,,,,,,,,,,Incarnate Word,Slnd,284,0.17771544696735403,0,1
+indiana,Indiana,B10,,,,,,,,,,,,,,Indiana,B10,34,0.9329991026121305,0,1
+indiana-state,Indiana St.,MVC,,,,,,,,,,,,,,Indiana St.,MVC,233,0.27151357735232273,0,1
+iona,Iona,Metro,,,,,,,,,,,,,,Iona,Metro,232,0.2723053403240593,0,1
+iowa,Iowa,B10,,,,,,,,,,,,,,Iowa,B10,8,0.989399588087688,0,1
+iowa-state,Iowa St.,B12,,,,,,,,,,,,,,Iowa St.,B12,50,0.8920890082091296,0,1
+iu-indy,IU Indy,Horz,,,,,,,,,,,,,,IU Indy,Horz,227,0.2964831357717376,0,1
+jackson-state,Jackson St.,SWAC,,,,,,,,,,,,,,Jackson St.,SWAC,314,0.12736772372235686,0,1
+jacksonville,Jacksonville,ASun,,,,,,,,,,,,,,Jacksonville,ASun,188,0.42957374311508273,0,1
+jacksonville-state,Jacksonville St.,CUSA,,,,,,,,,,,,,,Jacksonville St.,CUSA,312,0.1309866144242025,0,1
+james-madison,James Madison,SB,,,,,,,,,,,,,,James Madison,SB,76,0.7920403303183488,0,1
+kansas,Kansas,B12,,,,,,,,,,,,,,Kansas,B12,48,0.8996616937862718,0,1
+kansas-state,Kansas State,B12,,,,,,,,,,,,,,Kansas St.,B12,62,0.8448165030929489,0,1
+kennesaw-state,Kennesaw St.,CUSA,,,,,,,,,,,,,,Kennesaw St.,CUSA,295,0.15815798422547797,0,1
+kent-state,Kent St.,MAC,,,,,,,,,,,,,,Kent St.,MAC,242,0.256169760677901,0,1
+kentucky,Kentucky,SEC,,,,,,,,,,,,,,Kentucky,SEC,7,0.9909933977711382,0,1
+la-salle,La Salle,A10,,,,,,,,,,,,,,La Salle,A10,210,0.33192896194658417,0,1
+la-tech,La. Tech,SB,,,,,,,,,,,,,,Louisiana Tech,SB,104,0.7172483212064376,0,1
+lafayette,Lafayette,Pat,,,,,,,,,,,,,,Lafayette,Pat,311,0.13118180299375634,0,1
+lamar,Lamar,Slnd,,,,,,,,,,,,,,Lamar,Slnd,237,0.2644404444290922,0,1
+le-moyne,Le Moyne,NEC,,,,,,,,,,,,,,Le Moyne,NEC,329,0.0953660351451097,0,1
+lehigh,Lehigh,Pat,,,,,,,,,,,,,,Lehigh,Pat,134,0.5826444256852921,0,1
+liberty,Liberty,CUSA,,,,,,,,,,,,,,Liberty,CUSA,127,0.6444679883407829,0,1
+lindenwood,Lindenwood,OVC,,,,,,,,,,,,,,Lindenwood,OVC,324,0.10895213428721114,0,1
+lipscomb,Lipscomb,ASun,,,,,,,,,,,,,,Lipscomb,ASun,280,0.18673586558449407,0,1
+little-rock,Little Rock,UAC,,,,,,,,,,,,,,Little Rock,UAC,300,0.14979011695577304,0,1
+liu,LIU,NEC,,,,,,,,,,,,,,LIU,NEC,302,0.14390573541136176,0,1
+long-beach-state,Long Beach St.,BW,,,,,,,,,,,,,,Long Beach St.,BW,341,0.0787776297649179,0,1
+longwood,Longwood,BSth,,,,,,,,,,,,,,Longwood,BSth,247,0.25395583389046766,0,1
+louisiana,Louisiana,SB,,,,,,,,,,,,,,Louisiana,SB,275,0.19447983926706236,0,1
+louisiana-monroe,Louisiana Monroe,SB,,,,,,,,,,,,,,Louisiana Monroe,SB,296,0.15649254734165471,0,1
+louisville,Louisville,ACC,,,,,,,,,,,,,,Louisville,ACC,10,0.9892524330923337,0,1
+loyola-chicago,Loyola Chicago,A10,,,,,,,,,,,,,,Loyola Chicago,A10,255,0.23268054281642972,0,1
+loyola-marymount,Loyola Marymount,WCC,,,,,,,,,,,,,,Loyola Marymount,WCC,101,0.7231466175427629,0,1
+loyola-md,Loyola MD,Pat,,,,,,,,,,,,,,Loyola MD,Pat,253,0.24042585221947274,0,1
+lsu,LSU,SEC,,,,,,,,,,,,,,LSU,SEC,4,0.9955369008173883,0,1
+maine,Maine,AE,,,,,,,,,,,,,,Maine,AE,208,0.33590907179168217,0,1
+manhattan,Manhattan,Metro,,,,,,,,,,,,,,Manhattan,Metro,342,0.07800541711056289,0,1
+marist,Marist,Metro,,,,,,,,,,,,,,Marist,Metro,274,0.1947368181598678,0,1
+marquette,Marquette,BE,,,,,,,,,,,,,,Marquette,BE,112,0.6888142296643004,0,1
+marshall,Marshall,SB,,,,,,,,,,,,,,Marshall,SB,139,0.5560039398360264,0,1
+maryland,Maryland,B10,,,,,,,,,,,,,,Maryland,B10,17,0.9776276950302106,0,1
+maryland-eastern-shore,Maryland Eastern Shore,MEAC,,,,,,,,,,,,,,Maryland Eastern Shore,MEAC,332,0.09183349166723705,0,1
+massachusetts,Massachusetts,MAC,,,,,,,,,,,,,,Massachusetts,MAC,133,0.5865806624041855,0,1
+mcneese-state,McNeese St,Slnd,,,,,,,,,,,,,,McNeese St.,Slnd,263,0.21631069269820993,0,1
+memphis,Memphis,Amer,,,,,,,,,,,,,,Memphis,Amer,105,0.7118222721648844,0,1
+mercer,Mercer,SC,,,,,,,,,,,,,,Mercer,SC,273,0.19531825124203825,0,1
+mercyhurst,Mercyhurst,NEC,,,,,,,,,,,,,,Mercyhurst,NEC,306,0.13808210860249667,0,1
+merrimack,Merrimack,Metro,,,,,,,,,,,,,,Merrimack,Metro,343,0.07561267805072697,0,1
+miami-oh,Miami (OH),MAC,,,,,,,,,,,,,,Miami OH,MAC,66,0.82428447137023,0,1
+miami-fl,Miami FL,ACC,,,,,,,,,,,,,,Miami FL,ACC,25,0.9597290470385247,0,1
+michigan,Michigan,B10,,,,,,,,,,,,,,Michigan,B10,3,0.995566364329348,0,1
+michigan-state,Michigan St.,B10,,,,,,,,,,,,,,Michigan St.,B10,28,0.9582612657218869,0,1
+middle-tennessee,Middle Tennessee,CUSA,,,,,,,,,,,,,,Middle Tennessee,CUSA,118,0.671514487557467,0,1
+milwaukee,Milwaukee,Horz,,,,,,,,,,,,,,Milwaukee,Horz,216,0.31513684844250384,0,1
+minnesota,Minnesota,B10,,,,,,,,,,,,,,Minnesota,B10,26,0.9596822044043795,0,1
+mississippi-state,Mississippi St.,SEC,,,,,,,,,,,,,,Mississippi St.,SEC,38,0.922413735305601,0,1
+mississippi-valley-state,Mississippi Valley St.,SWAC,,,,,,,,,,,,,,Mississippi Valley St.,SWAC,363,0.01353989943306697,0,1
+missouri,Missouri,SEC,,,,,,,,,,,,,,Missouri,SEC,79,0.7781471709753801,0,1
+missouri-state,Missouri St.,CUSA,,,,,,,,,,,,,,Missouri St.,CUSA,94,0.7354886706163474,0,1
+monmouth,Monmouth,CAA,,,,,,,,,,,,,,Monmouth,CAA,114,0.6809044484293432,0,1
+montana,Montana,BSky,,,,,,,,,,,,,,Montana,BSky,185,0.43461066776610313,0,1
+montana-state,Montana St.,BSky,,,,,,,,,,,,,,Montana St.,BSky,61,0.8496698612193877,0,1
+morehead-state,Morehead St.,OVC,,,,,,,,,,,,,,Morehead St.,OVC,319,0.12007827951063853,0,1
+morgan-state,Morgan St.,MEAC,,,,,,,,,,,,,,Morgan St.,MEAC,326,0.1059962677433472,0,1
+mount-state-mary-s,Mount St. Mary's,Metro,,,,,,,,,,,,,,Mount St. Mary's,Metro,347,0.06374810540965489,0,1
+murray-state,Murray St.,MVC,,,,,,,,,,,,,,Murray St.,MVC,80,0.7762389577121042,0,1
+n-dakota-state,N Dakota St,Sum,,,,,,,,,,,,,,North Dakota St.,Sum,110,0.6981722234068983,0,1
+navy,Navy,Pat,,,,,,,,,,,,,,Navy,Pat,157,0.5011521591413369,0,1
+north-carolina-state,NC State,ACC,,,,,,,,,,,,,,N.C. State,ACC,27,0.9588182376217129,0,1
+nebraska,Nebraska,B10,,,,,,,,,,,,,,Nebraska,B10,20,0.973788227014312,0,1
+nebraska-omaha,Nebraska Omaha,Sum,,,,,,,,,,,,,,Nebraska Omaha,Sum,241,0.2607225015031366,0,1
+nevada,Nevada,MWC,,,,,,,,,,,,,,Nevada,MWC,262,0.21994599601736883,0,1
+new-hampshire,New Hampshire,AE,,,,,,,,,,,,,,New Hampshire,AE,248,0.2526218103182963,0,1
+new-haven,New Haven,NEC,,,,,,,,,,,,,,New Haven,NEC,336,0.08480454443544674,0,1
+new-mexico,New Mexico,MWC,,,,,,,,,,,,,,New Mexico,MWC,147,0.5329475344707675,0,1
+new-mexico-state,New Mexico St.,CUSA,,,,,,,,,,,,,,New Mexico St.,CUSA,190,0.42006543087193743,0,1
+new-orleans,New Orleans,Slnd,,,,,,,,,,,,,,New Orleans,Slnd,349,0.0582833466856873,0,1
+niagara,Niagara,Metro,,,,,,,,,,,,,,Niagara,Metro,362,0.020959568522231103,0,1
+nicholls-state,Nicholls St.,Slnd,,,,,,,,,,,,,,Nicholls St.,Slnd,206,0.3477256376692861,0,1
+njit,NJIT,AE,,,,,,,,,,,,,,NJIT,AE,209,0.33389592492370707,0,1
+norfolk-state,Norfolk St.,MEAC,,,,,,,,,,,,,,Norfolk St.,MEAC,291,0.16645632679139732,0,1
+north-alabama,North Alabama,UAC,,,,,,,,,,,,,,North Alabama,UAC,278,0.18892460642484557,0,1
+north-carolina,North Carolina,ACC,,,,,,,,,,,,,,North Carolina,ACC,24,0.9654388900292765,0,1
+north-carolina-a-and-t,North Carolina A&T,CAA,,,,,,,,,,,,,,North Carolina A&T,CAA,251,0.2427829788580752,0,1
+north-carolina-central,North Carolina Central,MEAC,,,,,,,,,,,,,,North Carolina Central,MEAC,352,0.0459536866350156,0,1
+north-dakota,North Dakota,Sum,,,,,,,,,,,,,,North Dakota,Sum,335,0.08629465360419047,0,1
+north-florida,North Florida,ASun,,,,,,,,,,,,,,North Florida,ASun,182,0.4403428925632458,0,1
+north-texas,North Texas,Amer,,,,,,,,,,,,,,North Texas,Amer,151,0.521533939599759,0,1
+northeastern,Northeastern,CAA,,,,,,,,,,,,,,Northeastern,CAA,260,0.22345815900735688,0,1
+northern-ariz,Northern Ariz.,BSky,,,,,,,,,,,,,,Northern Arizona,BSky,279,0.18712235463522786,0,1
+northern-colo,Northern Colo.,BSky,,,,,,,,,,,,,,Northern Colorado,BSky,152,0.521426949151502,0,1
+northern-illinois,Northern Illinois,Horz,,,,,,,,,,,,,,Northern Illinois,Horz,261,0.2220891926532606,0,1
+northern-iowa,Northern Iowa,MVC,,,,,,,,,,,,,,Northern Iowa,MVC,175,0.4590109319045474,0,1
+northern-kentucky,Northern Kentucky,Horz,,,,,,,,,,,,,,Northern Kentucky,Horz,330,0.09472073325071606,0,1
+northwestern,Northwestern,B10,,,,,,,,,,,,,,Northwestern,B10,107,0.7088009342501036,0,1
+northwestern-state,Northwestern St.,Slnd,,,,,,,,,,,,,,Northwestern St.,Slnd,308,0.1340369755193683,0,1
+notre-dame,Notre Dame,ACC,,,,,,,,,,,,,,Notre Dame,ACC,13,0.9830080052069442,0,1
+oakland,Oakland,Horz,,,,,,,,,,,,,,Oakland,Horz,205,0.35596212866360927,0,1
+ohio,Ohio,MAC,,,,,,,,,,,,,,Ohio,MAC,162,0.4965496011269846,0,1
+ohio-state,Ohio St.,B10,,,,,,,,,,,,,,Ohio St.,B10,12,0.9860184464413004,0,1
+oklahoma,Oklahoma,SEC,,,,,,,,,,,,,,Oklahoma,SEC,22,0.9693825411032034,0,1
+oklahoma-state,Oklahoma St,B12,,,,,,,,,,,,,,Oklahoma St.,B12,23,0.9673794471598104,0,1
+old-dominion,Old Dominion,SB,,,,,,,,,,,,,,Old Dominion,SB,219,0.31052236332570726,0,1
+ole-miss,Ole Miss,SEC,,,,,,,,,,,,,,Mississippi,SEC,32,0.94226525059841,0,1
+oral-roberts,Oral Roberts,Sum,,,,,,,,,,,,,,Oral Roberts,Sum,230,0.279638100749917,0,1
+oregon,Oregon,B10,,,,,,,,,,,,,,Oregon,B10,37,0.9280805102184643,0,1
+oregon-state,Oregon St.,P12,,,,,,,,,,,,,,Oregon St.,P12,98,0.726110202768811,0,1
+pacific,Pacific,WCC,,,,,,,,,,,,,,Pacific,WCC,193,0.40606932846641397,0,1
+penn,Penn,Ivy,,,,,,,,,,,,,,Penn,Ivy,70,0.8110614241800331,0,1
+penn-state,Penn St.,B10,,,,,,,,,,,,,,Penn St.,B10,202,0.37200571914362607,0,1
+pepperdine,Pepperdine,WCC,,,,,,,,,,,,,,Pepperdine,WCC,173,0.46202603357744987,0,1
+pittsburgh,Pittsburgh,ACC,,,,,,,,,,,,,,Pittsburgh,ACC,73,0.7986556485461315,0,1
+portland,Portland,WCC,,,,,,,,,,,,,,Portland,WCC,90,0.7461583580246443,0,1
+portland-state,Portland St.,BSky,,,,,,,,,,,,,,Portland St.,BSky,309,0.13340779424205382,0,1
+prairie-view-a-and-m,Prairie View A&M,SWAC,,,,,,,,,,,,,,Prairie View A&M,SWAC,354,0.04314695176760286,0,1
+presbyterian,Presbyterian,BSth,,,,,,,,,,,,,,Presbyterian,BSth,353,0.045362218516473575,0,1
+princeton,Princeton,Ivy,,,,,,,,,,,,,,Princeton,Ivy,63,0.8414464194256706,0,1
+providence,Providence,BE,,,,,,,,,,,,,,Providence,BE,168,0.4788137505483037,0,1
+purdue,Purdue,B10,,,,,,,,,,,,,,Purdue,B10,88,0.750018542066926,0,1
+purdue-fort-wayne,Purdue Fort Wayne,Horz,,,,,,,,,,,,,,Purdue Fort Wayne,Horz,259,0.2266362830579338,0,1
+queens,Queens,ASun,,,,,,,,,,,,,,Queens,ASun,316,0.12597887160843985,0,1
+quinnipiac,Quinnipiac,Metro,,,,,,,,,,,,,,Quinnipiac,Metro,321,0.1180820221046431,0,1
+radford,Radford,BSth,,,,,,,,,,,,,,Radford,BSth,170,0.47328972173259776,0,1
+rhode-island,Rhode Island,A10,,,,,,,,,,,,,,Rhode Island,A10,72,0.8009851399456839,0,1
+rice,Rice,Amer,,,,,,,,,,,,,,Rice,Amer,81,0.7752920904842467,0,1
+richmond,Richmond,A10,,,,,,,,,,,,,,Richmond,A10,116,0.6748516869037172,0,1
+rider,Rider,Metro,,,,,,,,,,,,,,Rider,Metro,292,0.16631672433998587,0,1
+robert-morris,Robert Morris,Horz,,,,,,,,,,,,,,Robert Morris,Horz,141,0.5537953815568005,0,1
+rutgers,Rutgers,B10,,,,,,,,,,,,,,Rutgers,B10,55,0.8686575532063441,0,1
+sacramento-state,Sacramento St.,BW,,,,,,,,,,,,,,Sacramento St.,BW,136,0.5718492018768822,0,1
+sacred-heart,Sacred Heart,Metro,,,,,,,,,,,,,,Sacred Heart,Metro,298,0.15028834161822877,0,1
+saint-joseph-s,Saint Joseph's,A10,,,,,,,,,,,,,,Saint Joseph's,A10,97,0.7284044892787966,0,1
+saint-louis,Saint Louis,A10,,,,,,,,,,,,,,Saint Louis,A10,167,0.479582528824798,0,1
+saint-mary-s,Saint Mary's,WCC,,,,,,,,,,,,,,Saint Mary's,WCC,268,0.20529022111616885,0,1
+saint-peter-s,Saint Peter's,Metro,,,,,,,,,,,,,,Saint Peter's,Metro,337,0.08112268456568161,0,1
+sam-houston-state,Sam Houston St.,CUSA,,,,,,,,,,,,,,Sam Houston St.,CUSA,172,0.4662359743671353,0,1
+samford,Samford,SC,,,,,,,,,,,,,,Samford,SC,246,0.2549820911341275,0,1
+san-diego,San Diego,WCC,,,,,,,,,,,,,,San Diego,WCC,181,0.4405428050609205,0,1
+san-diego-state,San Diego St.,P12,,,,,,,,,,,,,,San Diego St.,P12,126,0.6481090355715206,0,1
+san-francisco,San Francisco,WCC,,,,,,,,,,,,,,San Francisco,WCC,117,0.6741697812630124,0,1
+san-jose-state,San Jose St.,MWC,,,,,,,,,,,,,,San Jose St.,MWC,269,0.20325139362380476,0,1
+santa-clara,Santa Clara,WCC,,,,,,,,,,,,,,Santa Clara,WCC,64,0.8384738762289176,0,1
+seattle,Seattle,WCC,,,,,,,,,,,,,,Seattle,WCC,212,0.32898085024955076,0,1
+seton-hall,Seton Hall,BE,,,,,,,,,,,,,,Seton Hall,BE,84,0.7627635208112716,0,1
+siena,Siena,Metro,,,,,,,,,,,,,,Siena,Metro,200,0.3784633397831695,0,1
+siu-edwardsville,SIU Edwardsville,OVC,,,,,,,,,,,,,,SIU Edwardsville,OVC,257,0.22899402245933012,0,1
+smu,SMU,ACC,,,,,,,,,,,,,,SMU,ACC,75,0.793806293640104,0,1
+south-alabama,South Alabama,SB,,,,,,,,,,,,,,South Alabama,SB,290,0.16826272627279015,0,1
+south-carolina,South Carolina,SEC,,,,,,,,,,,,,,South Carolina,SEC,1,0.9974115650617162,0,1
+south-carolina-state,South Carolina State,MEAC,,,,,,,,,,,,,,South Carolina St.,MEAC,350,0.04712086610148298,0,1
+south-dakota,South Dakota,Sum,,,,,,,,,,,,,,South Dakota,Sum,150,0.5218621568065355,0,1
+south-dakota-state,South Dakota St,Sum,,,,,,,,,,,,,,South Dakota St.,Sum,45,0.9008900589528436,0,1
+south-fla,South Fla.,Amer,,,,,,,,,,,,,,South Florida,Amer,65,0.8286358629672501,0,1
+southeast-missouri-state,Southeast Missouri St.,OVC,,,,,,,,,,,,,,Southeast Missouri St.,OVC,293,0.16219486691796153,0,1
+southeastern-louisiana,Southeastern Louisiana,Slnd,,,,,,,,,,,,,,Southeastern Louisiana,Slnd,299,0.15009804036946223,0,1
+southern,Southern,SWAC,,,,,,,,,,,,,,Southern,SWAC,231,0.27711771877159763,0,1
+southern-illinois,Southern Illinois,MVC,,,,,,,,,,,,,,Southern Illinois,MVC,166,0.4850579511609806,0,1
+southern-indiana,Southern Indiana,OVC,,,,,,,,,,,,,,Southern Indiana,OVC,142,0.547654639354025,0,1
+southern-miss,Southern Miss,SB,,,,,,,,,,,,,,Southern Miss,SB,140,0.5556190172530233,0,1
+southern-utah,Southern Utah,BSky,,,,,,,,,,,,,,Southern Utah,BSky,160,0.49694747942712053,0,1
+state-bonaventure,St. Bonaventure,A10,,,,,,,,,,,,,,St. Bonaventure,A10,236,0.2675071591889459,0,1
+state-john-s,St. John's,BE,,,,,,,,,,,,,,St. John's,BE,47,0.9002559240962456,0,1
+state-thomas,St. Thomas,Sum,,,,,,,,,,,,,,St. Thomas,Sum,144,0.5455364578101709,0,1
+stanford,Stanford,ACC,,,,,,,,,,,,,,Stanford,ACC,91,0.7434008581951781,0,1
+stephen-f-austin,Stephen F. Austin,Slnd,,,,,,,,,,,,,,Stephen F. Austin,Slnd,164,0.49065849059524164,0,1
+stetson,Stetson,ASun,,,,,,,,,,,,,,Stetson,ASun,304,0.1390664546028803,0,1
+stonehill,Stonehill,NEC,,,,,,,,,,,,,,Stonehill,NEC,333,0.08772133390417704,0,1
+stony-brook,Stony Brook,CAA,,,,,,,,,,,,,,Stony Brook,CAA,187,0.4298554832073654,0,1
+syracuse,Syracuse,ACC,,,,,,,,,,,,,,Syracuse,ACC,51,0.8886108784467073,0,1
+tarleton-state,Tarleton St.,UAC,,,,,,,,,,,,,,Tarleton St.,UAC,264,0.21569419408676982,0,1
+tcu,TCU,B12,,,,,,,,,,,,,,TCU,B12,15,0.9794859863004809,0,1
+temple,Temple,Amer,,,,,,,,,,,,,,Temple,Amer,108,0.7087196041872429,0,1
+tennessee,Tennessee,SEC,,,,,,,,,,,,,,Tennessee,SEC,19,0.9741320198013315,0,1
+tennessee-martin,Tennessee Martin,OVC,,,,,,,,,,,,,,Tennessee Martin,OVC,307,0.13657431577268356,0,1
+tennessee-state,Tennessee St.,OVC,,,,,,,,,,,,,,Tennessee St.,OVC,323,0.11285937218919115,0,1
+tennessee-tech,Tennessee Tech,SC,,,,,,,,,,,,,,Tennessee Tech,SC,249,0.24509040784551073,0,1
+texas,Texas,SEC,,,,,,,,,,,,,,Texas,SEC,5,0.994687673316148,0,1
+texas-a-and-m,Texas A&M,SEC,,,,,,,,,,,,,,Texas A&M,SEC,69,0.8142558916744315,0,1
+texas-a-and-m-corpus-chris,Texas A&M Corpus Chris,Slnd,,,,,,,,,,,,,,Texas A&M Corpus Chris,Slnd,288,0.17132787421266302,0,1
+texas-southern,Texas Southern,SWAC,,,,,,,,,,,,,,Texas Southern,SWAC,357,0.04067800537642237,0,1
+texas-state,Texas St.,P12,,,,,,,,,,,,,,Texas St.,P12,83,0.7708158814569137,0,1
+texas-tech,Texas Tech,B12,,,,,,,,,,,,,,Texas Tech,B12,59,0.8559954816919463,0,1
+toledo,Toledo,MAC,,,,,,,,,,,,,,Toledo,MAC,124,0.6501033875080138,0,1
+towson,Towson,CAA,,,,,,,,,,,,,,Towson,CAA,148,0.5286808395436355,0,1
+troy,Troy,SB,,,,,,,,,,,,,,Troy,SB,217,0.3124551120686805,0,1
+tulane,Tulane,Amer,,,,,,,,,,,,,,Tulane,Amer,92,0.7369683882832984,0,1
+tulsa,Tulsa,Amer,,,,,,,,,,,,,,Tulsa,Amer,99,0.725296642976183,0,1
+uab,UAB,Amer,,,,,,,,,,,,,,UAB,Amer,223,0.30227791717384406,0,1
+uc-davis,UC Davis,MWC,,,,,,,,,,,,,,UC Davis,MWC,149,0.5248785666117423,0,1
+uc-irvine,UC Irvine,BW,,,,,,,,,,,,,,UC Irvine,BW,129,0.6285009896147589,0,1
+uc-riverside,UC Riverside,BW,,,,,,,,,,,,,,UC Riverside,BW,315,0.12614579340243698,0,1
+uc-san-diego,UC San Diego,BW,,,,,,,,,,,,,,UC San Diego,BW,123,0.6531629346662686,0,1
+uc-santa-barbara,UC Santa Barbara,BW,,,,,,,,,,,,,,UC Santa Barbara,BW,106,0.7098683042698993,0,1
+ucf,UCF,B12,,,,,,,,,,,,,,UCF,B12,131,0.6198107403888139,0,1
+ucla,UCLA,B10,,,,,,,,,,,,,,UCLA,B10,9,0.9893813274830618,0,1
+uconn,UConn,BE,,,,,,,,,,,,,,Connecticut,BE,2,0.9970408109847284,0,1
+umass-lowell,UMass Lowell,AE,,,,,,,,,,,,,,UMass Lowell,AE,325,0.1076434220458733,0,1
+umbc,UMBC,AE,,,,,,,,,,,,,,UMBC,AE,171,0.4678250328722784,0,1
+umkc,UMKC,Sum,,,,,,,,,,,,,,UMKC,Sum,224,0.30201071102681676,0,1
+unc-asheville,UNC Asheville,BSth,,,,,,,,,,,,,,UNC Asheville,BSth,346,0.06632609855345363,0,1
+unc-greensboro,UNC Greensboro,SC,,,,,,,,,,,,,,UNC Greensboro,SC,289,0.16866216971558512,0,1
+unc-wilmington,UNC Wilmington,CAA,,,,,,,,,,,,,,UNC Wilmington,CAA,153,0.5183519355562469,0,1
+unlv,UNLV,MWC,,,,,,,,,,,,,,UNLV,MWC,78,0.784144883400468,0,1
+usc,USC,B10,,,,,,,,,,,,,,USC,B10,6,0.9943051946706799,0,1
+usc-upstate,USC Upstate,BSth,,,,,,,,,,,,,,USC Upstate,BSth,266,0.2117502466893397,0,1
+ut-arlington,UT Arlington,UAC,,,,,,,,,,,,,,UT Arlington,UAC,204,0.36573277571228113,0,1
+ut-rio-grande-valley,UT Rio Grande Valley,Slnd,,,,,,,,,,,,,,UT Rio Grande Valley,Slnd,281,0.1867052253855157,0,1
+utah,Utah,B12,,,,,,,,,,,,,,Utah,B12,41,0.9089985080660272,0,1
+utah-state,Utah St.,P12,,,,,,,,,,,,,,Utah St.,P12,229,0.28575223521588655,0,1
+utah-tech,Utah Tech,BSky,,,,,,,,,,,,,,Utah Tech,BSky,338,0.08056814916876258,0,1
+utah-valley,Utah Valley,BW,,,,,,,,,,,,,,Utah Valley,BW,174,0.4618900760834954,0,1
+utep,UTEP,MWC,,,,,,,,,,,,,,UTEP,MWC,252,0.2420473229493923,0,1
+utsa,UTSA,Amer,,,,,,,,,,,,,,UTSA,Amer,146,0.5377200836977737,0,1
+valparaiso,Valparaiso,MVC,,,,,,,,,,,,,,Valparaiso,MVC,286,0.1756798288454296,0,1
+vanderbilt,Vanderbilt,SEC,,,,,,,,,,,,,,Vanderbilt,SEC,18,0.975108357866643,0,1
+vcu,VCU,A10,,,,,,,,,,,,,,VCU,A10,122,0.6621883482897036,0,1
+vermont,Vermont,AE,,,,,,,,,,,,,,Vermont,AE,203,0.37036794703202225,0,1
+villanova,Villanova,BE,,,,,,,,,,,,,,Villanova,BE,46,0.9003149258885245,0,1
+virginia,Virginia,ACC,,,,,,,,,,,,,,Virginia,ACC,40,0.9124316772852721,0,1
+virginia-tech,Virginia Tech,ACC,,,,,,,,,,,,,,Virginia Tech,ACC,31,0.9461115528271816,0,1
+wagner,Wagner,NEC,,,,,,,,,,,,,,Wagner,NEC,361,0.021734113258460447,0,1
+wake-forest,Wake Forest,ACC,,,,,,,,,,,,,,Wake Forest,ACC,103,0.718518628570623,0,1
+washington,Washington,B10,,,,,,,,,,,,,,Washington,B10,14,0.9809960962963533,0,1
+washington-state,Washington St.,P12,,,,,,,,,,,,,,Washington St.,P12,128,0.63960371199912,0,1
+weber-state,Weber St.,BSky,,,,,,,,,,,,,,Weber St.,BSky,254,0.23655806687961073,0,1
+west-florida,West Florida,ASun,,,,,,,,,,,,,,West Florida,ASun,348,0.06348525060351298,0,1
+west-georgia,West Georgia,UAC,,,,,,,,,,,,,,West Georgia,UAC,285,0.17609127264029845,0,1
+west-virginia,West Virginia,B12,,,,,,,,,,,,,,West Virginia,B12,29,0.94942086356992,0,1
+western-carolina,Western Carolina,SC,,,,,,,,,,,,,,Western Carolina,SC,213,0.3289685595441607,0,1
+western-illinois,Western Illinois,OVC,,,,,,,,,,,,,,Western Illinois,OVC,214,0.3284275321418926,0,1
+western-kentucky,Western Kentucky,CUSA,,,,,,,,,,,,,,Western Kentucky,CUSA,195,0.3983912868167367,0,1
+western-michigan,Western Michigan,MAC,,,,,,,,,,,,,,Western Michigan,MAC,222,0.3031633790442049,0,1
+wichita-state,Wichita St.,Amer,,,,,,,,,,,,,,Wichita St.,Amer,238,0.26400860090889655,0,1
+william-and-mary,William & Mary,CAA,,,,,,,,,,,,,,William & Mary,CAA,199,0.38174783512385024,0,1
+winthrop,Winthrop,BSth,,,,,,,,,,,,,,Winthrop,BSth,271,0.19651122586427075,0,1
+wisconsin,Wisconsin,B10,,,,,,,,,,,,,,Wisconsin,B10,57,0.8598584201025924,0,1
+wofford,Wofford,SC,,,,,,,,,,,,,,Wofford,SC,265,0.21187806045613594,0,1
+wright-state,Wright St.,Horz,,,,,,,,,,,,,,Wright St.,Horz,317,0.12341417551933771,0,1
+wyoming,Wyoming,MWC,,,,,,,,,,,,,,Wyoming,MWC,245,0.2550429301416861,0,1
+xavier,Xavier,BE,,,,,,,,,,,,,,Xavier,BE,113,0.6830808300662633,0,1
+yale,Yale,Ivy,,,,,,,,,,,,,,Yale,Ivy,220,0.3068250029020039,0,1
+youngstown-state,Youngstown St.,Horz,,,,,,,,,,,,,,Youngstown St.,Horz,159,0.5005138392728773,0,1
