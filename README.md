@@ -32,8 +32,8 @@ At rollover, update settings, source article URLs/manual capture paths, and refr
 ## Requirements
 - Python 3.11
 - Dependencies in `requirements.txt`
-- Tesseract OCR installed on system PATH (required for The IX image parsing)
-- Optional: `OPENAI_API_KEY` to use OpenAI vision extraction for The IX (recommended)
+- Tesseract OCR on the system PATH for image-only IX articles
+- Optional: `OPENAI_API_KEY` to use OpenAI vision extraction for image-only IX articles
 - Optional: `OPENAI_MODEL` (defaults to `gpt-4.1`, then falls back to `gpt-4o` and `gpt-4o-mini`)
 
 ## Install
@@ -46,7 +46,12 @@ python -m playwright install chromium
 
 To enable OpenAI extraction for The IX, copy `.env.example` to `.env` and set `OPENAI_API_KEY`.
 
-The IX supports the expanded 76-team field. Old image-specific team corrections have been removed.
+For The IX, the scraper reads the embedded bracket PDF directly with `pypdf`.
+It uses the outer columns for the four regions and the opening-round key for both
+teams in each split slot. It checks for 76 distinct teams and 12 opening-round
+games with matching seeds. The article supplies the first and next four out.
+This path requires neither OCR nor an API key. A malformed bracket PDF fails
+validation instead of sending unrelated article photos to image extraction.
 
 If Chromium install permissions are restricted, set a local browser path first:
 ```bash
