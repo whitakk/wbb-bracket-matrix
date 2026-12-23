@@ -1,364 +1,364 @@
 team,conference,net_rank,wab_rank,wab,q1_w,q1_l,q2_w,q2_l,q3_w,q3_l,q4_w,q4_l
-Abilene Christian,UAC,63,53,0.28,0,1,0,0,0,0,8,0
-Air Force,Mountain West,192,309,-6.86,0,0,0,1,0,0,4,7
-Akron,MAC,210,179,-3.29,0,3,0,0,0,2,5,2
-Alabama,SEC,36,97,-1.22,0,1,0,0,2,1,11,1
-Alabama A&M,SWAC,307,134,-2.27,0,4,0,0,0,0,2,2
-Alabama St.,SWAC,312,277,-5.96,0,1,0,1,0,1,1,5
-Albany,America East,233,129,-2.15,0,2,0,1,0,1,9,1
-Alcorn St.,SWAC,361,212,-3.99,0,3,0,0,0,1,0,3
-American,Patriot,297,325,-7.60,0,0,0,1,0,1,1,7
-Appalachian St.,Sun Belt,187,225,-4.37,0,1,0,0,2,3,3,3
-Arizona,Big 12,76,54,0.28,0,2,0,1,1,0,9,0
-Arizona St,Big 12,32,22,1.87,0,0,2,0,2,0,11,0
+Abilene Christian,UAC,62,51,0.28,0,1,0,0,0,0,8,0
+Air Force,Mountain West,194,308,-6.88,0,0,0,1,0,2,4,5
+Akron,MAC,208,174,-3.29,0,3,0,0,0,2,5,2
+Alabama,SEC,37,95,-1.24,0,1,0,0,2,1,11,1
+Alabama A&M,SWAC,303,166,-3.11,0,4,0,0,0,1,2,2
+Alabama St.,SWAC,311,273,-5.97,0,1,0,1,0,1,1,5
+Albany,America East,232,127,-2.17,0,2,0,1,0,1,9,1
+Alcorn St.,SWAC,361,212,-4.01,0,3,0,0,0,1,0,3
+American,Patriot,295,324,-7.64,0,0,0,1,0,1,1,7
+Appalachian St.,Sun Belt,188,223,-4.41,0,1,0,0,2,3,3,3
+Arizona,Big 12,76,53,0.26,0,2,0,1,1,0,9,0
+Arizona St,Big 12,32,21,1.89,0,0,2,0,3,0,10,0
 Arkansas,SEC,109,57,0.07,0,0,0,0,2,0,9,1
-Arkansas Pine Bluff,SWAC,283,313,-7.02,0,1,0,2,0,2,2,5
-Arkansas St.,Sun Belt,211,285,-6.24,0,1,0,0,0,2,4,5
-Army West Point,Patriot,99,100,-1.28,0,1,0,0,1,1,6,1
-Auburn,SEC,83,86,-0.94,0,0,1,3,1,1,8,0
-Austin Peay,UAC,158,204,-3.86,0,0,0,1,0,1,5,3
-Ball St.,MAC,148,191,-3.58,0,3,0,0,0,4,4,1
-Baylor,Big 12,28,40,0.92,0,2,0,0,2,0,10,0
-Bellarmine,ASUN,343,332,-7.79,0,2,0,1,0,2,0,6
-Belmont,MVC,144,159,-2.86,0,3,0,3,0,1,4,1
-Bethune Cookman,SWAC,238,196,-3.72,0,2,0,1,0,0,5,3
-Binghamton,America East,145,155,-2.80,0,1,0,2,0,3,7,0
-Boise St.,Pac-12,195,269,-5.64,0,0,0,1,0,2,5,4
-Boston College,ACC,126,119,-1.87,0,2,1,1,0,0,7,2
-Boston University,Patriot,326,358,-9.62,0,0,0,0,0,1,2,9
-Bowling Green,MAC,204,232,-4.53,0,1,0,0,0,1,5,4
-Bradley,MVC,189,216,-4.10,0,2,0,1,0,1,6,3
-Brown,Ivy League,231,270,-5.65,0,1,0,0,0,0,6,6
-Bryant,America East,227,148,-2.67,0,0,0,0,0,1,8,2
-Bucknell,Patriot,234,312,-6.99,0,0,0,3,0,0,3,6
-Buffalo,MAC,288,306,-6.79,0,0,0,1,0,0,4,7
-Butler,Big East,38,32,1.24,0,0,1,0,2,0,11,0
-BYU,Big 12,35,50,0.30,0,0,1,1,1,1,11,0
-CA Baptist,Big West,123,124,-2.05,0,1,0,0,1,1,7,2
-Cal Poly,Big West,321,201,-3.80,0,2,0,0,0,0,2,4
-Cal St. Bakersfield,Big West,313,300,-6.64,0,3,0,0,0,2,1,5
-Cal St. Fullerton,Big West,264,228,-4.45,0,0,0,0,0,0,5,5
-Cal St. Northridge,Big West,246,222,-4.28,0,0,0,0,0,1,3,4
-California,ACC,49,36,1.05,0,1,0,0,3,0,9,0
-Campbell,CAA,331,346,-8.63,0,2,0,0,0,1,2,8
-Canisius,Metro,252,263,-5.46,0,1,0,2,0,0,6,5
-Central Arkansas,UAC,185,203,-3.85,0,1,0,1,0,2,3,2
-Central Connecticut,NEC,346,353,-9.30,0,0,0,2,0,1,3,8
-Central Michigan,MAC,308,243,-4.89,0,3,0,1,1,0,1,5
-Charleston,CAA,212,154,-2.78,0,1,0,1,0,1,4,2
-Charleston Southern,Big South,358,361,-11.02,0,0,0,2,0,1,1,10
-Charlotte,American,201,262,-5.39,0,0,0,1,0,2,4,4
-Chattanooga,SoCon,124,111,-1.59,1,0,0,0,0,1,8,2
-Chicago St.,NEC,356,351,-9.21,0,1,0,2,0,2,1,7
-Cincinnati,Big 12,94,102,-1.33,0,2,0,1,2,2,7,0
-Clemson,ACC,37,46,0.54,0,3,0,0,1,0,11,0
-Cleveland St.,Horizon,280,294,-6.47,0,0,0,0,0,1,6,6
-Coastal Carolina,Sun Belt,168,173,-3.17,0,3,0,0,0,0,6,3
-Colgate,Patriot,348,308,-6.85,0,0,0,0,0,0,2,7
-Colorado,Big 12,56,30,1.30,0,0,2,1,1,0,9,0
-Colorado St.,Pac-12,103,122,-1.92,0,2,0,1,0,0,9,1
-Columbia,Ivy League,46,16,2.53,1,3,1,0,3,0,6,0
-Coppin St.,MEAC,318,321,-7.46,0,3,0,2,0,1,2,6
-Cornell,Ivy League,284,248,-4.98,0,1,0,1,0,1,5,4
-Creighton,Big East,87,91,-1.13,0,2,1,1,2,1,4,1
-Dartmouth,Ivy League,244,223,-4.29,0,1,0,1,0,0,5,4
-Davidson,Atlantic 10,88,149,-2.67,0,3,0,4,1,0,5,1
-Dayton,Atlantic 10,140,125,-2.07,0,1,1,0,0,1,6,2
-Delaware,CUSA,200,198,-3.74,0,2,0,1,0,2,4,2
-Delaware St.,MEAC,357,340,-8.29,0,1,0,2,0,1,1,7
-Denver,WCC,291,268,-5.57,0,2,0,0,0,1,3,5
-DePaul,Big East,136,131,-2.18,0,2,0,2,1,2,9,0
-Detroit Mercy,Horizon,196,202,-3.81,0,3,0,0,0,0,6,4
-Drake,MVC,224,260,-5.36,0,1,0,2,0,1,6,4
-Drexel,CAA,151,190,-3.58,0,0,0,1,0,2,6,2
-Duke,ACC,8,17,2.20,1,5,2,0,0,0,4,0
-Duquesne,Atlantic 10,154,84,-0.92,0,1,0,1,1,0,9,1
-East Carolina,American,279,264,-5.47,0,0,0,2,0,0,5,5
-East Tennessee St.,SoCon,170,112,-1.67,0,2,0,0,0,1,9,1
-East Texas A&M,Southland,176,240,-4.76,0,1,0,1,0,2,4,3
-Eastern Illinois,OVC,293,348,-8.77,0,2,0,2,0,3,2,6
-Eastern Kentucky,UAC,184,116,-1.81,0,1,0,0,0,0,8,2
-Eastern Michigan,MAC,237,275,-5.87,0,3,0,0,0,0,2,6
-Eastern Washington,Big Sky,135,133,-2.24,0,1,0,0,0,2,7,1
-Elon,CAA,149,157,-2.81,0,2,0,0,1,0,5,3
-Evansville,MVC,353,360,-10.61,0,2,0,0,0,0,1,11
-Fairfield,Metro,42,69,-0.29,1,1,1,1,1,2,7,0
-FDU,NEC,209,152,-2.76,0,4,0,0,0,1,6,2
-FIU,CUSA,239,182,-3.36,0,1,0,1,0,0,5,3
-Florida,SEC,64,79,-0.82,0,2,0,1,2,1,7,0
-Florida A&M,SWAC,344,293,-6.45,0,0,0,2,0,0,0,6
-Florida Atlantic,American,186,214,-4.02,0,2,0,1,0,1,6,3
-Florida Gulf Coast,ASUN,127,164,-2.93,0,3,0,1,0,3,6,0
-Florida St.,ACC,61,52,0.29,0,2,1,0,1,0,9,1
-Fordham,Atlantic 10,260,241,-4.79,0,1,0,0,0,1,6,4
-Fresno St.,Pac-12,80,58,0.02,0,0,0,1,1,0,9,0
-Furman,SoCon,155,158,-2.81,0,0,0,1,0,1,7,2
-Gardner Webb,Big South,355,350,-9.11,0,2,0,0,0,0,0,9
-George Mason,Atlantic 10,86,85,-0.92,0,1,0,1,4,1,7,1
-George Washington,Atlantic 10,116,209,-3.96,0,1,0,0,0,3,7,2
-Georgetown,Big East,107,210,-3.98,0,2,0,2,0,3,7,1
-Georgia,SEC,58,80,-0.82,0,0,0,2,2,1,9,0
-Georgia Southern,Sun Belt,250,329,-7.69,0,0,0,0,0,0,3,8
-Georgia St.,Sun Belt,310,341,-8.29,0,2,0,0,0,2,1,7
-Georgia Tech,ACC,90,94,-1.17,0,4,0,3,1,0,6,0
-Gonzaga,Pac-12,89,147,-2.66,0,2,0,1,0,2,7,1
-Grambling St.,SWAC,311,291,-6.34,0,3,0,3,0,1,1,4
-Grand Canyon,Mountain West,129,138,-2.34,0,0,1,0,1,3,6,1
-Green Bay,Horizon,43,31,1.27,1,2,1,1,1,0,5,0
-Hampton,CAA,285,282,-6.20,0,0,0,0,0,2,2,5
-Harvard,Ivy League,51,59,0.00,0,2,2,1,2,2,5,0
-Hawaii,Mountain West,203,258,-5.31,0,1,0,2,0,2,2,3
-High Point,Big South,146,239,-4.74,0,0,0,1,0,0,6,5
-Hofstra,CAA,222,167,-2.96,0,0,0,1,0,1,5,2
-Holy Cross,Patriot,177,230,-4.47,0,0,0,3,1,2,4,2
-Houston,Big 12,93,78,-0.81,0,2,0,3,1,0,8,0
-Houston Christian,Southland,328,320,-7.42,0,1,0,2,0,2,2,5
-Howard,MEAC,167,333,-7.81,0,1,0,1,0,5,4,4
-Idaho,Big Sky,77,61,-0.11,0,0,0,0,2,0,8,1
-Idaho St.,Big Sky,180,220,-4.18,0,1,0,0,0,2,6,3
-Illinois,Big Ten,11,26,1.52,1,0,0,0,1,0,10,0
-Illinois Chicago,MVC,108,89,-1.04,0,1,0,1,0,0,10,1
-Illinois St.,MVC,68,62,-0.12,0,1,2,0,0,2,7,0
-Incarnate Word,Southland,219,213,-3.99,0,0,0,0,1,2,4,3
-Indiana,Big Ten,31,49,0.32,0,1,0,0,3,1,9,0
-Indiana St.,MVC,242,244,-4.92,0,1,0,3,0,2,6,2
-Iona,Metro,174,175,-3.20,0,1,0,1,0,0,8,3
-Iowa,Big Ten,15,7,3.51,2,1,2,0,1,0,7,0
-Iowa St.,Big 12,59,60,-0.10,0,2,0,1,0,0,11,0
-IU Indy,Horizon,267,328,-7.64,0,0,0,0,0,2,3,7
-Jackson St.,SWAC,298,286,-6.25,0,1,0,0,0,2,1,5
-Jacksonville,ASUN,147,139,-2.34,0,2,0,1,0,0,2,2
-Jacksonville St.,CUSA,296,288,-6.30,0,0,0,0,0,1,2,6
-James Madison,Sun Belt,73,123,-2.02,0,1,0,2,1,1,8,1
-Kansas,Big 12,71,87,-0.97,0,3,0,0,1,1,8,1
-Kansas State,Big 12,55,55,0.17,0,2,0,0,3,1,9,0
-Kennesaw St.,CUSA,327,314,-7.06,0,0,0,1,0,0,2,7
-Kent St.,MAC,317,335,-7.83,0,2,0,0,0,0,1,8
-Kentucky,SEC,7,10,3.41,2,0,2,0,1,0,8,0
-La Salle,Atlantic 10,160,172,-3.11,0,1,1,1,0,2,4,2
-La. Tech,Sun Belt,57,75,-0.79,0,1,0,1,1,1,9,0
-Lafayette,Patriot,339,301,-6.64,0,2,0,1,0,0,1,6
-Lamar,Southland,220,261,-5.37,0,0,0,2,0,1,4,4
-Le Moyne,NEC,329,292,-6.34,0,3,0,1,0,1,3,5
-Lehigh,Patriot,115,137,-2.33,0,2,1,1,0,2,4,1
-Liberty,CUSA,128,194,-3.67,0,1,1,1,0,4,3,1
-Lindenwood,OVC,294,324,-7.56,0,1,0,1,0,3,2,5
-Lipscomb,ASUN,306,316,-7.24,0,2,0,0,0,3,1,5
-Little Rock,UAC,282,280,-6.19,0,2,0,0,0,2,2,5
-LIU,NEC,320,304,-6.71,0,0,0,2,0,3,2,4
-Long Beach St.,Big West,340,337,-8.03,0,0,0,2,0,2,0,6
-Longwood,Big South,207,227,-4.42,0,0,0,2,1,0,3,4
-Louisiana,Sun Belt,245,295,-6.55,0,0,0,1,0,2,5,5
-Louisiana Monroe,Sun Belt,274,303,-6.66,0,3,0,0,0,2,2,5
-Louisville,ACC,9,12,2.88,2,2,1,0,1,0,10,0
-Loyola Chicago,Atlantic 10,255,283,-6.21,0,1,0,2,0,2,4,4
-Loyola Marymount,WCC,122,106,-1.46,0,0,0,2,0,1,9,0
-Loyola MD,Patriot,275,279,-6.15,0,0,0,0,0,2,3,5
-LSU,SEC,3,9,3.41,3,0,0,0,2,0,9,0
+Arkansas Pine Bluff,SWAC,282,312,-7.00,0,1,0,2,0,2,2,5
+Arkansas St.,Sun Belt,214,314,-7.16,0,1,0,0,0,2,4,6
+Army West Point,Patriot,100,99,-1.32,0,1,0,0,1,1,6,1
+Auburn,SEC,82,86,-0.96,0,0,1,3,1,1,8,0
+Austin Peay,UAC,168,230,-4.57,0,0,0,1,0,2,5,3
+Ball St.,MAC,145,188,-3.59,0,3,0,0,0,4,4,1
+Baylor,Big 12,28,40,0.88,0,2,0,0,2,0,10,0
+Bellarmine,ASUN,343,329,-7.79,0,2,0,1,0,2,0,6
+Belmont,MVC,153,204,-3.89,0,3,0,3,0,1,4,2
+Bethune Cookman,SWAC,238,193,-3.70,0,2,0,1,0,0,5,3
+Binghamton,America East,143,155,-2.85,0,1,0,2,0,3,7,0
+Boise St.,Pac-12,200,264,-5.62,0,0,0,1,0,3,6,3
+Boston College,ACC,138,119,-1.96,0,3,1,1,0,0,7,2
+Boston University,Patriot,328,355,-9.64,0,0,0,0,0,1,2,9
+Bowling Green,MAC,205,228,-4.55,0,1,0,0,0,1,5,4
+Bradley,MVC,179,206,-3.96,0,2,0,1,0,1,7,3
+Brown,Ivy League,234,266,-5.66,0,1,0,0,0,0,6,6
+Bryant,America East,226,146,-2.71,0,0,0,0,0,0,8,3
+Bucknell,Patriot,231,311,-6.99,0,0,0,3,0,0,3,6
+Buffalo,MAC,289,303,-6.79,0,0,0,1,0,0,4,7
+Butler,Big East,39,25,1.60,0,0,1,0,3,0,11,0
+BYU,Big 12,35,54,0.26,0,0,1,1,1,1,11,0
+CA Baptist,Big West,122,121,-2.08,0,1,0,0,1,1,7,2
+Cal Poly,Big West,321,200,-3.80,0,2,0,0,0,0,2,4
+Cal St. Bakersfield,Big West,312,297,-6.63,0,3,0,0,0,2,1,5
+Cal St. Fullerton,Big West,263,225,-4.45,0,0,0,0,0,0,5,5
+Cal St. Northridge,Big West,251,222,-4.32,0,0,0,0,0,1,3,4
+California,ACC,46,35,1.07,0,1,0,0,2,0,11,0
+Campbell,CAA,323,347,-9.16,0,2,0,1,0,1,2,8
+Canisius,Metro,253,260,-5.47,0,1,0,2,0,0,6,5
+Central Arkansas,UAC,186,202,-3.81,0,1,0,1,0,2,3,2
+Central Connecticut,NEC,346,352,-9.35,0,0,0,2,0,1,3,8
+Central Michigan,MAC,313,247,-4.99,0,3,0,1,1,0,1,5
+Charleston,CAA,211,156,-2.85,0,1,0,1,0,1,4,2
+Charleston Southern,Big South,358,361,-11.04,0,0,0,2,0,1,1,10
+Charlotte,American,204,261,-5.50,0,0,0,1,0,2,4,4
+Chattanooga,SoCon,123,109,-1.60,1,0,0,0,0,1,8,2
+Chicago St.,NEC,355,348,-9.22,0,1,0,2,0,2,1,7
+Cincinnati,Big 12,93,98,-1.29,0,2,0,1,2,2,7,0
+Clemson,ACC,36,45,0.56,0,3,0,0,1,0,11,0
+Cleveland St.,Horizon,279,290,-6.46,0,0,0,0,0,1,6,6
+Coastal Carolina,Sun Belt,164,168,-3.15,0,3,0,0,0,0,6,3
+Colgate,Patriot,347,306,-6.85,0,0,0,0,0,0,2,7
+Colorado,Big 12,57,33,1.25,0,0,2,1,1,0,9,0
+Colorado St.,Pac-12,101,118,-1.91,0,2,0,1,0,0,9,1
+Columbia,Ivy League,47,16,2.48,1,3,2,0,2,0,6,0
+Coppin St.,MEAC,320,342,-8.42,0,3,0,1,0,1,2,8
+Cornell,Ivy League,286,246,-4.98,0,1,0,1,0,1,5,4
+Creighton,Big East,87,106,-1.53,0,2,1,2,2,1,4,1
+Dartmouth,Ivy League,248,220,-4.31,0,1,0,1,0,0,5,4
+Davidson,Atlantic 10,90,189,-3.60,0,3,0,4,1,0,5,2
+Dayton,Atlantic 10,136,122,-2.11,0,1,1,0,0,1,7,2
+Delaware,CUSA,203,198,-3.78,0,2,0,1,0,2,4,2
+Delaware St.,MEAC,357,338,-8.27,0,1,0,2,0,1,1,7
+Denver,WCC,269,263,-5.54,0,2,0,0,0,1,4,5
+DePaul,Big East,134,128,-2.18,0,2,0,2,1,2,9,0
+Detroit Mercy,Horizon,197,201,-3.81,0,3,0,0,0,0,6,4
+Drake,MVC,224,256,-5.38,0,1,0,2,0,1,6,4
+Drexel,CAA,148,190,-3.61,0,0,0,1,0,2,6,2
+Duke,ACC,9,17,2.28,1,5,2,0,0,0,4,0
+Duquesne,Atlantic 10,149,82,-0.92,0,1,0,1,1,0,9,1
+East Carolina,American,278,259,-5.46,0,0,0,2,0,0,5,5
+East Tennessee St.,SoCon,170,110,-1.63,0,2,0,0,0,1,9,1
+East Texas A&M,Southland,176,238,-4.75,0,1,0,1,0,1,4,4
+Eastern Illinois,OVC,292,346,-8.74,0,2,0,2,0,3,2,6
+Eastern Kentucky,UAC,185,114,-1.82,0,1,0,0,0,0,8,2
+Eastern Michigan,MAC,237,271,-5.90,0,3,0,0,0,0,2,6
+Eastern Washington,Big Sky,133,130,-2.22,0,1,0,0,1,2,6,1
+Elon,CAA,147,150,-2.79,0,2,0,0,1,0,5,3
+Evansville,MVC,352,360,-10.62,0,2,0,0,0,0,1,11
+Fairfield,Metro,43,69,-0.33,1,1,1,1,1,2,7,0
+FDU,NEC,209,148,-2.77,0,4,0,0,0,1,6,2
+FIU,CUSA,239,179,-3.35,0,1,0,1,0,0,5,3
+Florida,SEC,63,78,-0.84,0,2,0,1,2,1,8,0
+Florida A&M,SWAC,345,309,-6.88,0,0,0,3,0,0,0,6
+Florida Atlantic,American,187,209,-4.00,0,2,0,1,0,1,6,3
+Florida Gulf Coast,ASUN,125,162,-2.99,0,3,0,1,0,3,6,0
+Florida St.,ACC,61,50,0.28,0,2,1,0,1,0,9,1
+Fordham,Atlantic 10,259,241,-4.80,0,1,0,0,0,1,6,4
+Fresno St.,Pac-12,85,58,0.02,0,0,0,1,1,0,10,0
+Furman,SoCon,154,187,-3.59,0,0,0,1,0,2,7,2
+Gardner Webb,Big South,354,358,-10.00,0,2,0,0,0,0,0,10
+George Mason,Atlantic 10,86,87,-0.99,0,1,0,1,4,1,7,1
+George Washington,Atlantic 10,119,207,-3.98,0,1,0,0,0,3,7,2
+Georgetown,Big East,107,210,-4.00,0,2,0,2,0,3,7,1
+Georgia,SEC,58,76,-0.83,0,0,0,2,1,1,10,0
+Georgia Southern,Sun Belt,241,337,-8.21,0,0,0,1,0,0,3,8
+Georgia St.,Sun Belt,309,339,-8.31,0,2,0,0,0,2,1,7
+Georgia Tech,ACC,89,94,-1.20,0,4,0,3,1,0,6,0
+Gonzaga,Pac-12,88,144,-2.64,0,2,0,1,0,3,7,0
+Grambling St.,SWAC,310,289,-6.41,0,3,0,2,0,2,1,4
+Grand Canyon,Mountain West,130,135,-2.40,0,0,1,0,1,2,6,2
+Green Bay,Horizon,38,29,1.45,1,2,1,1,1,0,6,0
+Hampton,CAA,288,279,-6.22,0,0,0,0,0,1,2,6
+Harvard,Ivy League,52,61,-0.07,0,2,2,1,2,2,5,0
+Hawaii,Mountain West,191,272,-5.91,0,1,0,2,0,4,2,2
+High Point,Big South,146,240,-4.79,0,0,0,1,0,0,6,5
+Hofstra,CAA,222,161,-2.96,0,0,0,1,0,1,5,2
+Holy Cross,Patriot,178,231,-4.64,0,0,0,4,0,1,5,2
+Houston,Big 12,94,79,-0.85,0,2,0,3,1,0,8,0
+Houston Christian,Southland,331,321,-7.47,0,1,0,2,0,2,2,5
+Howard,MEAC,172,332,-7.90,0,1,0,1,0,4,4,5
+Idaho,Big Sky,77,62,-0.10,0,0,0,0,2,1,8,0
+Idaho St.,Big Sky,181,218,-4.23,0,1,0,0,0,1,6,4
+Illinois,Big Ten,8,27,1.54,1,0,0,0,1,0,11,0
+Illinois Chicago,MVC,115,89,-1.07,0,1,0,1,0,0,11,1
+Illinois St.,MVC,64,59,-0.02,0,1,2,0,0,2,7,0
+Incarnate Word,Southland,220,211,-4.00,0,0,0,0,1,2,4,3
+Indiana,Big Ten,30,48,0.30,0,1,0,0,3,1,9,0
+Indiana St.,MVC,243,244,-4.95,0,1,0,3,0,2,6,2
+Iona,Metro,175,171,-3.21,0,1,0,1,0,0,8,3
+Iowa,Big Ten,15,7,3.50,2,1,2,0,1,0,7,0
+Iowa St.,Big 12,59,63,-0.12,0,2,0,1,0,0,11,0
+IU Indy,Horizon,270,326,-7.68,0,0,0,0,0,2,3,7
+Jackson St.,SWAC,298,281,-6.28,0,1,0,0,0,2,1,5
+Jacksonville,ASUN,141,132,-2.32,0,2,0,1,0,0,2,2
+Jacksonville St.,CUSA,300,284,-6.32,0,0,0,0,0,1,2,6
+James Madison,Sun Belt,74,120,-2.03,0,1,0,2,1,1,9,1
+Kansas,Big 12,70,85,-0.96,0,3,0,0,1,1,8,1
+Kansas State,Big 12,54,55,0.17,0,2,0,0,3,1,9,0
+Kennesaw St.,CUSA,329,313,-7.06,0,0,0,1,0,0,2,7
+Kent St.,MAC,315,331,-7.83,0,2,0,0,0,0,1,8
+Kentucky,SEC,7,10,3.37,2,0,2,0,1,0,8,0
+La Salle,Atlantic 10,158,167,-3.14,0,1,1,1,0,2,4,2
+La. Tech,Sun Belt,56,73,-0.76,0,1,0,1,1,1,9,0
+Lafayette,Patriot,338,296,-6.63,0,2,0,1,0,0,1,6
+Lamar,Southland,221,258,-5.41,0,0,0,2,0,1,4,4
+Le Moyne,NEC,330,286,-6.34,0,3,0,1,0,0,3,6
+Lehigh,Patriot,116,134,-2.37,0,2,1,1,0,2,4,1
+Liberty,CUSA,128,199,-3.79,0,1,1,2,0,3,3,1
+Lindenwood,OVC,285,344,-8.52,0,1,0,1,0,3,2,6
+Lipscomb,ASUN,308,316,-7.28,0,2,0,0,0,3,1,5
+Little Rock,UAC,283,278,-6.20,0,2,0,0,0,2,2,5
+LIU,NEC,319,301,-6.73,0,0,0,2,0,2,2,5
+Long Beach St.,Big West,340,334,-8.04,0,0,0,2,0,2,0,6
+Longwood,Big South,210,227,-4.46,0,0,0,2,1,0,3,4
+Louisiana,Sun Belt,244,294,-6.54,0,0,0,1,0,2,5,5
+Louisiana Monroe,Sun Belt,276,300,-6.72,0,3,0,0,0,2,2,5
+Louisville,ACC,10,12,2.94,2,2,1,0,1,0,10,0
+Loyola Chicago,Atlantic 10,255,277,-6.19,0,1,0,2,0,2,4,4
+Loyola Marymount,WCC,132,136,-2.41,0,0,0,2,0,1,9,1
+Loyola MD,Patriot,277,275,-6.17,0,0,0,0,0,2,3,5
+LSU,SEC,3,9,3.38,3,0,0,0,2,0,9,0
 LSU New Orleans,Southland,360,362,-11.09,0,1,0,0,0,3,0,9
-Maine,America East,228,192,-3.61,0,2,0,3,0,3,5,0
-Manhattan,Metro,334,318,-7.35,0,0,0,1,0,0,3,7
-Marist,Metro,270,352,-9.25,0,0,0,0,0,1,3,9
-Marquette,Big East,125,174,-3.19,0,3,0,2,1,2,5,1
-Marshall,Sun Belt,97,66,-0.25,0,2,0,1,1,0,8,0
-Maryland,Big Ten,20,35,1.08,0,3,1,0,1,0,8,0
-Maryland Eastern Shore,MEAC,316,299,-6.63,0,0,0,5,0,4,1,2
-Massachusetts,MAC,114,153,-2.76,0,2,0,1,0,1,7,2
-McNeese St,Southland,266,276,-5.89,0,1,0,0,0,2,4,5
-Memphis,American,113,51,0.30,0,2,1,1,0,0,7,0
-Mercer,SoCon,303,156,-2.80,0,1,0,0,0,1,7,2
-Mercyhurst,NEC,263,307,-6.81,0,2,0,2,0,0,3,6
-Merrimack,Metro,352,359,-9.76,0,1,0,2,0,1,0,8
-Miami (FL),ACC,25,28,1.38,0,3,2,0,0,0,9,0
-Miami (OH),MAC,69,63,-0.15,0,2,0,0,3,1,5,0
-Michigan,Big Ten,1,5,4.79,4,0,1,0,1,0,6,0
-Michigan St.,Big Ten,27,33,1.23,0,1,1,0,2,0,9,0
-Middle Tennessee,CUSA,105,93,-1.14,0,1,1,1,3,2,5,1
-Milwaukee,Horizon,236,319,-7.41,0,2,0,0,0,1,3,7
-Minnesota,Big Ten,22,19,2.00,0,0,2,0,4,0,8,0
-Mississippi St.,SEC,30,18,2.06,1,1,1,0,2,0,8,0
-Mississippi Valley St.,SWAC,362,363,-11.67,0,0,0,1,0,2,0,10
-Missouri,SEC,91,109,-1.53,0,1,0,2,0,1,11,0
-Missouri St.,CUSA,104,161,-2.88,0,1,0,1,0,1,8,2
-Monmouth,CAA,102,90,-1.04,0,1,0,1,0,0,8,1
-Montana,Big Sky,175,126,-2.13,0,2,0,1,0,1,4,1
-Montana St.,Big Sky,40,39,0.99,1,2,0,0,4,1,1,0
-Morehead St.,OVC,319,344,-8.43,0,3,0,1,0,0,0,8
-Morgan St.,MEAC,350,342,-8.31,0,4,0,2,0,1,0,7
-Mount St. Mary's,Metro,345,298,-6.60,0,3,0,0,0,1,3,6
-Murray St.,MVC,79,115,-1.77,0,1,0,1,1,1,9,1
-N Dakota St,Summit League,119,193,-3.61,0,1,0,2,1,4,3,0
-N.C. A&T,CAA,256,215,-4.10,0,1,0,1,0,1,3,3
-N.C. Central,MEAC,347,354,-9.32,0,3,0,0,0,1,1,9
-Navy,Patriot,193,176,-3.20,0,2,0,2,0,3,5,0
-NC State,ACC,33,42,0.76,0,4,2,1,1,0,7,0
-Nebraska,Big Ten,14,29,1.37,0,1,1,0,2,0,8,0
-Nebraska Omaha,Summit League,301,278,-6.14,0,2,0,1,0,1,5,5
-Nevada,Mountain West,268,347,-8.76,0,0,0,0,0,3,2,7
-New Hampshire,America East,214,234,-4.67,0,0,0,0,0,0,7,5
-New Haven,NEC,300,281,-6.19,0,1,0,1,0,0,2,6
-New Mexico,Mountain West,172,233,-4.62,0,1,0,1,0,3,3,2
-New Mexico St.,CUSA,111,169,-3.06,0,0,0,1,0,0,9,3
-Niagara,Metro,359,357,-9.62,0,1,0,0,0,0,1,10
-Nicholls St.,Southland,261,266,-5.51,0,0,0,2,0,1,3,4
-NJIT,America East,230,145,-2.60,0,0,0,0,0,1,9,2
-Norfolk St.,MEAC,309,207,-3.92,0,2,0,3,0,1,3,2
-North Alabama,UAC,251,135,-2.32,0,3,0,0,0,0,5,2
-North Carolina,ACC,26,15,2.56,0,3,4,0,1,0,7,0
-North Dakota,Summit League,323,238,-4.73,0,1,0,0,0,1,2,4
-North Florida,ASUN,225,246,-4.93,0,0,0,3,0,0,5,4
-North Texas,American,152,88,-1.02,0,1,0,1,0,0,6,1
-Northeastern,CAA,287,272,-5.70,0,0,0,0,0,1,3,5
-Northern Ariz.,Big Sky,243,219,-4.15,0,3,0,2,0,0,2,3
-Northern Colo.,Big Sky,117,96,-1.21,0,3,0,1,0,1,5,0
-Northern Illinois,Horizon,299,343,-8.36,0,1,0,0,0,1,3,8
-Northern Iowa,MVC,202,235,-4.68,0,2,0,3,0,2,2,2
-Northern Kentucky,Horizon,330,267,-5.51,0,4,0,1,0,0,2,5
-Northwestern,Big Ten,100,105,-1.42,0,1,2,1,1,1,7,2
-Northwestern St.,Southland,305,254,-5.14,0,3,0,1,0,1,3,4
-Notre Dame,ACC,13,6,3.93,3,2,0,0,3,0,5,0
-Oakland,Horizon,229,165,-2.94,0,2,0,2,0,1,4,1
-Ohio,MAC,173,162,-2.92,0,0,0,0,0,2,4,2
-Ohio St.,Big Ten,21,23,1.86,0,2,2,0,1,0,8,0
-Oklahoma,SEC,18,13,2.69,2,1,2,1,0,0,8,0
-Oklahoma St,Big 12,24,34,1.11,0,3,3,0,0,1,8,0
-Old Dominion,Sun Belt,205,208,-3.95,0,0,0,3,0,0,4,3
-Ole Miss,SEC,39,41,0.80,0,1,1,0,2,1,8,0
-Oral Roberts,Summit League,262,259,-5.36,0,3,0,2,0,1,2,4
-Oregon,Big Ten,44,74,-0.75,0,1,2,2,2,2,6,0
-Oregon St.,Pac-12,81,71,-0.50,0,1,3,1,0,1,5,1
-Pacific,WCC,194,249,-4.99,0,1,0,0,0,2,4,4
-Penn,Ivy League,75,67,-0.25,0,1,0,1,1,1,8,0
-Penn St.,Big Ten,247,274,-5.80,0,4,0,1,0,3,2,3
-Pepperdine,WCC,133,186,-3.49,0,0,0,2,0,1,7,2
-Pittsburgh,ACC,53,81,-0.87,0,0,0,1,1,0,9,1
-Portland,WCC,78,107,-1.48,0,3,0,1,0,0,7,1
-Portland St.,Big Sky,315,356,-9.41,0,1,0,2,0,0,0,9
-Prairie View A&M,SWAC,351,200,-3.78,0,1,0,1,0,2,0,2
-Presbyterian,Big South,349,355,-9.35,0,0,0,0,0,2,0,8
-Princeton,Ivy League,47,21,1.91,0,1,3,2,5,0,3,0
-Providence,Big East,213,284,-6.24,0,2,0,1,0,4,4,3
-Purdue,Big Ten,150,117,-1.82,0,1,0,2,1,0,7,1
-Purdue Fort Wayne,Horizon,254,296,-6.56,0,0,0,0,0,0,5,7
-Queens,ASUN,304,252,-5.09,0,2,0,0,0,0,3,5
-Quinnipiac,Metro,292,330,-7.74,0,1,0,0,0,0,3,8
-Radford,Big South,161,140,-2.40,0,3,0,0,0,2,5,1
-Rhode Island,Atlantic 10,48,83,-0.90,0,2,1,2,0,1,7,0
-Rice,American,70,48,0.40,0,0,2,1,1,1,8,0
-Richmond,Atlantic 10,62,65,-0.18,1,0,0,1,0,1,10,0
-Rider,Metro,271,255,-5.14,0,0,0,1,0,1,5,4
-Robert Morris,Horizon,197,183,-3.42,0,1,0,2,0,0,6,3
-Rutgers,Big Ten,50,44,0.62,0,1,1,0,1,1,11,0
-Sacramento St.,Big West,156,177,-3.28,0,0,0,1,0,0,6,3
-Sacred Heart,Metro,253,290,-6.31,0,1,0,2,0,1,3,5
-Saint Joseph's,Atlantic 10,82,82,-0.88,0,2,1,1,1,2,4,0
-Saint Louis,Atlantic 10,179,297,-6.57,0,0,0,0,0,3,7,5
-Saint Mary's,WCC,325,349,-8.81,0,0,0,1,0,1,1,8
-Saint Peter's,Metro,335,289,-6.30,0,1,0,2,0,1,1,5
-Sam Houston St.,CUSA,171,104,-1.37,0,1,0,0,0,2,5,0
-Samford,SoCon,190,187,-3.51,0,3,0,0,0,2,4,2
-San Diego,WCC,178,178,-3.28,0,1,0,0,1,1,8,3
-San Diego St.,Pac-12,137,224,-4.30,0,0,0,1,0,2,8,3
-San Francisco,WCC,110,98,-1.23,0,0,0,2,0,0,9,1
-San Jose St.,Mountain West,235,163,-2.92,0,3,0,0,0,0,6,3
-Santa Clara,WCC,98,73,-0.67,0,2,1,1,0,0,7,1
-Seattle,WCC,198,218,-4.13,0,1,0,1,0,1,5,3
-Seton Hall,Big East,74,101,-1.29,0,3,2,4,0,1,5,0
-Siena,Metro,240,251,-5.06,0,0,0,1,0,0,8,5
-SIU Edwardsville,OVC,259,217,-4.13,0,1,0,1,0,1,5,3
-SMU,ACC,130,180,-3.30,0,0,1,2,0,2,8,2
-South Alabama,Sun Belt,314,327,-7.63,0,1,0,1,0,1,3,7
-South Carolina,SEC,2,1,8.49,9,0,0,0,0,0,6,0
-South Carolina State,MEAC,337,302,-6.64,0,1,0,2,0,1,6,5
-South Dakota,Summit League,182,253,-5.10,0,0,0,1,1,0,4,5
-South Dakota St,Summit League,66,38,1.02,0,4,3,0,1,1,3,0
-South Fla.,American,60,68,-0.27,0,0,1,2,2,1,8,0
-Southeast Missouri St.,OVC,290,322,-7.46,0,2,0,1,0,3,3,5
-Southeastern Louisiana,Southland,322,250,-5.02,0,3,0,1,0,1,3,4
-Southern,SWAC,272,166,-2.95,0,8,0,1,0,3,0,0
-Southern Illinois,MVC,162,121,-1.89,0,1,0,0,0,0,9,2
-Southern Indiana,OVC,120,150,-2.72,0,3,0,1,0,3,3,0
-Southern Miss.,Sun Belt,142,168,-3.06,0,0,0,2,0,1,8,2
-Southern Utah,Big Sky,157,231,-4.48,0,1,0,0,0,1,4,4
-St. Bonaventure,Atlantic 10,206,195,-3.68,0,0,0,0,0,0,8,4
-St. John's,Big East,34,43,0.71,0,2,1,1,3,0,7,0
-St. Thomas,Summit League,138,181,-3.30,0,1,0,0,1,1,4,3
-Stanford,ACC,131,132,-2.21,0,2,0,4,2,2,4,0
-Stephen F. Austin,Southland,226,184,-3.43,0,0,0,1,0,3,4,1
-Stetson,ASUN,302,317,-7.34,0,3,0,1,0,0,2,7
-Stonehill,NEC,338,339,-8.13,0,2,0,0,0,2,1,7
-Stony Brook,CAA,95,72,-0.60,0,1,0,0,0,0,7,1
-Syracuse,ACC,52,24,1.64,1,0,1,1,1,0,8,0
-Tarleton St.,UAC,208,118,-1.86,0,2,0,0,0,0,4,2
-TCU,Big 12,10,20,1.94,1,1,0,0,3,0,10,0
-Temple,American,84,47,0.42,0,1,1,1,2,1,6,0
-Tennessee,SEC,19,27,1.50,1,3,0,0,2,0,10,0
-Tennessee Martin,OVC,332,273,-5.80,0,1,0,2,0,2,3,4
-Tennessee St.,OVC,277,237,-4.73,0,4,0,0,0,1,4,4
-Tennessee Tech,SoCon,248,226,-4.40,0,1,0,0,0,2,5,3
-Texas,SEC,4,2,5.96,6,0,0,0,1,0,8,0
-Texas A&M,SEC,165,128,-2.15,0,1,0,1,0,0,9,2
-Texas A&M Corpus Chris,Southland,336,242,-4.86,0,1,0,1,0,2,2,3
-Texas Southern,SWAC,354,336,-7.91,0,3,0,2,0,3,0,5
-Texas St.,Pac-12,85,45,0.55,0,0,0,0,1,0,13,0
-Texas Tech,Big 12,65,56,0.16,0,2,1,0,2,1,7,0
-Toledo,MAC,101,108,-1.50,0,1,0,1,0,1,6,1
-Towson,CAA,143,99,-1.26,0,2,0,1,0,1,6,0
-Troy,Sun Belt,257,236,-4.68,0,2,0,0,0,1,5,4
-Tulane,American,92,77,-0.81,0,0,0,1,1,1,9,0
-Tulsa,American,96,110,-1.54,1,0,0,0,1,1,7,2
-UAB,American,232,247,-4.97,0,0,0,1,0,1,4,4
-UC Davis,Mountain West,169,287,-6.30,0,0,0,1,0,1,4,6
-UC Irvine,Big West,139,189,-3.54,0,1,0,0,0,0,6,4
-UC Riverside,Big West,324,334,-7.82,0,0,0,0,0,2,0,7
-UC San Diego,Big West,141,143,-2.59,0,1,0,0,0,0,6,3
-UC Santa Barbara,Big West,112,142,-2.48,0,0,0,2,0,1,6,1
-UCF,Big 12,153,120,-1.88,0,0,0,3,0,0,11,1
-UCLA,Big Ten,12,8,3.50,3,3,1,0,2,0,4,0
-UConn,Big East,6,4,5.28,5,5,0,0,3,0,1,0
-UMass Lowell,America East,295,265,-5.49,0,0,0,0,0,2,6,4
-UMBC,America East,159,211,-3.98,0,1,0,1,0,0,6,4
-UMKC,Summit League,216,271,-5.66,0,2,0,1,0,3,3,3
-UNC Asheville,Big South,342,331,-7.74,0,1,0,0,0,1,2,7
-UNC Greensboro,SoCon,258,141,-2.47,0,2,0,1,0,0,4,2
-UNC Wilmington,CAA,163,113,-1.67,0,0,0,0,0,1,5,1
-UNLV,Mountain West,72,76,-0.80,0,2,0,2,0,1,6,0
+Maine,America East,228,191,-3.64,0,2,0,3,0,3,5,0
+Manhattan,Metro,335,318,-7.36,0,0,0,1,0,0,3,7
+Marist,Metro,272,349,-9.26,0,0,0,0,0,1,3,9
+Marquette,Big East,124,169,-3.16,0,3,0,2,1,2,6,1
+Marshall,Sun Belt,106,67,-0.27,0,2,0,1,1,0,9,0
+Maryland,Big Ten,20,36,1.05,0,3,1,0,1,0,8,0
+Maryland Eastern Shore,MEAC,316,299,-6.68,0,0,0,5,0,4,1,2
+Massachusetts,MAC,121,154,-2.85,0,2,0,1,0,0,7,3
+McNeese St,Southland,267,270,-5.90,0,1,0,0,0,2,4,5
+Memphis,American,114,49,0.29,0,2,1,1,0,0,7,0
+Mercer,SoCon,302,149,-2.79,0,1,0,0,0,1,7,2
+Mercyhurst,NEC,264,304,-6.82,0,2,0,2,0,0,3,6
+Merrimack,Metro,351,357,-9.82,0,1,0,2,0,0,0,9
+Miami (FL),ACC,22,28,1.48,0,3,2,0,0,0,10,0
+Miami (OH),MAC,68,60,-0.06,0,2,0,0,3,1,5,0
+Michigan,Big Ten,1,5,4.84,4,0,1,0,1,0,6,0
+Michigan St.,Big Ten,26,32,1.25,0,1,1,0,2,0,9,0
+Middle Tennessee,CUSA,105,93,-1.20,0,1,1,1,3,2,5,1
+Milwaukee,Horizon,229,319,-7.37,0,2,0,0,0,1,3,7
+Minnesota,Big Ten,23,19,1.95,0,0,2,0,4,0,8,0
+Mississippi St.,SEC,31,18,2.00,1,1,1,0,2,0,8,0
+Mississippi Valley St.,SWAC,362,363,-11.70,0,0,0,1,0,2,0,10
+Missouri,SEC,91,107,-1.55,0,1,0,2,0,1,11,0
+Missouri St.,CUSA,96,157,-2.86,0,1,0,1,0,1,9,2
+Monmouth,CAA,104,88,-1.06,0,1,0,1,0,0,8,1
+Montana,Big Sky,174,123,-2.11,0,2,0,1,0,1,4,1
+Montana St.,Big Sky,42,39,0.95,1,2,0,0,4,1,1,0
+Morehead St.,OVC,318,343,-8.43,0,3,0,1,0,0,0,8
+Morgan St.,MEAC,350,340,-8.33,0,4,0,2,0,1,0,7
+Mount St. Mary's,Metro,344,295,-6.61,0,3,0,0,0,1,3,6
+Murray St.,MVC,79,115,-1.82,0,1,0,1,1,1,9,1
+N Dakota St,Summit League,118,185,-3.58,0,1,0,2,1,4,3,0
+N.C. A&T,CAA,258,216,-4.14,0,1,0,1,0,1,3,3
+N.C. Central,MEAC,349,359,-10.34,0,3,0,0,0,1,1,10
+Navy,Patriot,199,172,-3.22,0,2,0,2,0,3,5,0
+NC State,ACC,33,42,0.73,0,4,2,1,1,0,7,0
+Nebraska,Big Ten,14,31,1.41,0,1,1,0,2,0,8,0
+Nebraska Omaha,Summit League,299,274,-6.10,0,2,0,1,0,1,5,5
+Nevada,Mountain West,257,345,-8.71,0,0,0,0,0,2,3,8
+New Hampshire,America East,212,232,-4.68,0,0,0,0,0,0,7,5
+New Haven,NEC,305,287,-6.37,0,2,0,1,0,0,2,6
+New Mexico,Mountain West,173,235,-4.72,0,1,0,0,0,4,3,2
+New Mexico St.,CUSA,112,163,-3.08,0,0,0,1,0,0,9,3
+Niagara,Metro,359,354,-9.62,0,1,0,0,0,0,1,10
+Nicholls St.,Southland,266,262,-5.52,0,0,0,2,0,0,3,5
+NJIT,America East,230,142,-2.62,0,0,0,0,0,1,9,2
+Norfolk St.,MEAC,307,205,-3.92,0,2,0,3,0,1,3,2
+North Alabama,UAC,250,133,-2.33,0,3,0,0,0,0,5,2
+North Carolina,ACC,27,15,2.52,0,3,4,0,1,0,7,0
+North Dakota,Summit League,324,236,-4.73,0,1,0,0,0,1,2,4
+North Florida,ASUN,223,243,-4.93,0,0,0,3,0,0,5,4
+North Texas,American,152,113,-1.77,0,1,0,1,0,1,6,1
+Northeastern,CAA,284,267,-5.74,0,0,0,0,0,0,4,6
+Northern Ariz.,Big Sky,245,217,-4.22,0,3,0,1,0,1,2,3
+Northern Colo.,Big Sky,108,91,-1.16,0,3,0,1,0,1,6,0
+Northern Illinois,Horizon,294,341,-8.36,0,1,0,0,0,1,3,8
+Northern Iowa,MVC,192,229,-4.56,0,2,0,3,0,2,3,2
+Northern Kentucky,Horizon,326,288,-6.40,0,4,0,1,0,0,2,6
+Northwestern,Big Ten,102,103,-1.44,0,1,2,1,1,1,7,2
+Northwestern St.,Southland,306,253,-5.14,0,3,0,1,0,1,3,4
+Notre Dame,ACC,13,6,3.89,3,2,0,0,3,0,5,0
+Oakland,Horizon,233,186,-3.59,0,2,0,2,0,2,4,1
+Ohio,MAC,166,151,-2.81,0,0,0,0,1,2,4,2
+Ohio St.,Big Ten,21,22,1.85,0,2,2,0,1,0,8,0
+Oklahoma,SEC,18,13,2.66,2,1,2,1,0,0,8,0
+Oklahoma St,Big 12,25,34,1.09,0,3,3,0,0,1,8,0
+Old Dominion,Sun Belt,227,213,-4.10,0,1,0,3,0,0,4,3
+Ole Miss,SEC,40,41,0.78,0,1,1,0,2,1,8,0
+Oral Roberts,Summit League,265,257,-5.39,0,3,0,2,0,1,2,4
+Oregon,Big Ten,45,74,-0.80,0,1,2,2,2,2,6,0
+Oregon St.,Pac-12,81,71,-0.53,0,1,3,1,0,1,5,1
+Pacific,WCC,189,245,-4.97,0,1,0,0,0,2,5,4
+Penn,Ivy League,75,66,-0.27,0,1,1,1,0,1,8,0
+Penn St.,Big Ten,246,268,-5.82,0,4,0,1,0,3,2,3
+Pepperdine,WCC,127,182,-3.52,0,0,0,2,0,1,7,2
+Pittsburgh,ACC,53,80,-0.90,0,0,0,1,1,0,9,1
+Portland,WCC,78,105,-1.50,0,3,0,1,0,1,7,0
+Portland St.,Big Sky,314,353,-9.42,0,1,0,2,0,0,0,9
+Prairie View A&M,SWAC,353,233,-4.70,0,1,0,1,0,2,0,3
+Presbyterian,Big South,348,351,-9.34,0,0,0,0,0,2,0,8
+Princeton,Ivy League,48,23,1.74,0,1,3,2,6,0,2,0
+Providence,Big East,213,283,-6.31,0,2,0,1,0,3,4,4
+Purdue,Big Ten,163,153,-2.84,0,1,0,2,1,0,7,2
+Purdue Fort Wayne,Horizon,252,293,-6.54,0,0,0,0,0,0,5,7
+Queens,ASUN,304,251,-5.09,0,2,0,0,0,0,4,5
+Quinnipiac,Metro,293,328,-7.75,0,1,0,0,0,0,3,8
+Radford,Big South,156,137,-2.42,0,3,0,0,0,2,5,1
+Rhode Island,Atlantic 10,49,83,-0.94,0,2,1,3,0,0,7,0
+Rice,American,69,52,0.26,0,0,2,1,1,1,8,0
+Richmond,Atlantic 10,71,65,-0.23,1,0,0,1,0,1,11,0
+Rider,Metro,273,254,-5.15,0,0,0,1,0,1,5,4
+Robert Morris,Horizon,198,176,-3.32,0,1,0,2,0,0,6,3
+Rutgers,Big Ten,50,44,0.58,0,1,1,0,1,1,11,0
+Sacramento St.,Big West,150,173,-3.27,0,0,0,1,0,0,6,3
+Sacred Heart,Metro,254,285,-6.32,0,1,0,2,0,1,3,5
+Saint Joseph's,Atlantic 10,80,81,-0.91,0,2,1,1,1,2,4,0
+Saint Louis,Atlantic 10,177,292,-6.53,0,0,0,0,0,3,7,5
+Saint Mary's,WCC,327,356,-9.81,0,0,0,0,0,3,1,8
+Saint Peter's,Metro,334,282,-6.30,0,1,0,2,0,1,1,5
+Sam Houston St.,CUSA,171,101,-1.34,0,1,0,0,0,2,5,0
+Samford,SoCon,196,184,-3.56,0,3,0,0,0,2,4,2
+San Diego,WCC,180,178,-3.34,0,1,0,0,1,1,8,3
+San Diego St.,Pac-12,135,221,-4.31,0,0,0,1,0,2,8,3
+San Francisco,WCC,110,92,-1.19,0,0,0,2,0,0,9,1
+San Jose St.,Mountain West,235,159,-2.93,0,3,0,0,0,0,6,3
+Santa Clara,WCC,99,72,-0.70,0,2,1,1,1,0,6,1
+Seattle,WCC,201,215,-4.14,0,1,0,1,0,1,5,3
+Seton Hall,Big East,73,102,-1.34,0,3,2,4,0,1,5,0
+Siena,Metro,242,250,-5.07,0,0,0,1,0,0,8,5
+SIU Edwardsville,OVC,260,214,-4.14,0,1,0,1,0,1,5,3
+SMU,ACC,131,177,-3.33,0,0,1,2,0,2,8,2
+South Alabama,Sun Belt,317,325,-7.67,0,1,0,1,0,1,3,7
+South Carolina,SEC,2,1,8.47,9,0,0,0,0,0,6,0
+South Carolina State,MEAC,336,298,-6.65,0,1,0,2,0,1,6,5
+South Dakota,Summit League,182,252,-5.10,0,0,0,1,1,0,4,5
+South Dakota St,Summit League,66,37,1.02,0,4,3,0,1,1,3,0
+South Fla.,American,60,68,-0.32,0,0,1,2,2,1,8,0
+Southeast Missouri St.,OVC,291,320,-7.46,0,2,0,1,0,3,3,5
+Southeastern Louisiana,Southland,322,249,-5.03,0,3,0,1,0,1,3,4
+Southern,SWAC,271,160,-2.95,0,8,0,1,0,3,0,0
+Southern Illinois,MVC,165,152,-2.84,0,1,0,0,0,0,9,3
+Southern Indiana,OVC,111,145,-2.69,0,3,0,1,0,3,4,0
+Southern Miss.,Sun Belt,144,170,-3.16,0,0,0,1,0,2,8,2
+Southern Utah,Big Sky,160,237,-4.75,0,1,0,1,0,2,4,3
+St. Bonaventure,Atlantic 10,207,192,-3.68,0,0,0,0,0,0,8,4
+St. John's,Big East,34,43,0.60,0,2,1,0,3,1,8,0
+St. Thomas,Summit League,157,194,-3.71,0,1,0,1,1,1,4,3
+Stanford,ACC,126,129,-2.21,0,2,0,4,2,2,4,0
+Stephen F. Austin,Southland,225,180,-3.44,0,0,0,1,0,3,4,1
+Stetson,ASUN,301,317,-7.34,0,3,0,1,0,0,2,7
+Stonehill,NEC,339,335,-8.12,0,2,0,0,0,2,1,7
+Stony Brook,CAA,95,84,-0.96,0,1,0,1,0,0,7,1
+Syracuse,ACC,51,24,1.64,1,0,1,1,1,0,8,0
+Tarleton St.,UAC,206,116,-1.85,0,2,0,0,0,0,4,2
+TCU,Big 12,11,20,1.91,1,1,0,0,3,0,10,0
+Temple,American,83,47,0.39,0,1,1,1,2,1,6,0
+Tennessee,SEC,19,30,1.45,1,3,0,0,2,0,10,0
+Tennessee Martin,OVC,333,305,-6.84,0,1,0,2,0,2,3,5
+Tennessee St.,OVC,281,239,-4.77,0,4,0,0,0,1,4,4
+Tennessee Tech,SoCon,249,224,-4.43,0,1,0,0,0,2,5,3
+Texas,SEC,4,2,6.03,6,0,0,0,1,0,8,0
+Texas A&M,SEC,159,124,-2.13,0,1,0,1,0,0,10,2
+Texas A&M Corpus Chris,Southland,337,269,-5.88,0,1,0,0,0,3,2,4
+Texas Southern,SWAC,356,333,-7.96,0,3,0,2,0,3,0,5
+Texas St.,Pac-12,84,46,0.55,0,0,0,0,1,0,13,0
+Texas Tech,Big 12,65,56,0.10,0,2,1,0,2,1,7,0
+Toledo,MAC,97,104,-1.48,0,1,0,1,0,1,7,1
+Towson,CAA,142,97,-1.28,0,2,0,1,0,1,6,0
+Troy,Sun Belt,256,234,-4.71,0,2,0,0,0,1,5,4
+Tulane,American,92,75,-0.82,0,0,0,1,1,1,9,0
+Tulsa,American,98,108,-1.56,1,0,0,0,1,1,7,2
+UAB,American,236,248,-5.00,0,0,0,1,0,1,5,4
+UC Davis,Mountain West,169,280,-6.27,0,0,0,1,0,2,4,5
+UC Irvine,Big West,139,183,-3.55,0,1,0,0,0,0,6,4
+UC Riverside,Big West,325,330,-7.83,0,0,0,0,0,2,0,7
+UC San Diego,Big West,140,140,-2.58,0,1,0,0,0,0,6,3
+UC Santa Barbara,Big West,113,138,-2.46,0,0,0,2,1,1,5,1
+UCF,Big 12,151,117,-1.89,0,0,0,3,0,0,11,1
+UCLA,Big Ten,12,8,3.47,3,3,1,0,2,0,4,0
+UConn,Big East,6,4,5.26,5,5,0,0,3,0,1,0
+UMass Lowell,America East,297,291,-6.53,0,0,0,0,0,1,6,6
+UMBC,America East,155,208,-4.00,0,1,0,1,0,0,6,4
+UMKC,Summit League,217,265,-5.65,0,2,0,1,0,3,4,3
+UNC Asheville,Big South,342,327,-7.73,0,1,0,0,0,1,2,7
+UNC Greensboro,SoCon,261,139,-2.57,0,2,0,1,0,0,4,2
+UNC Wilmington,CAA,162,111,-1.65,0,0,0,0,0,1,6,1
+UNLV,Mountain West,72,77,-0.83,0,2,0,2,1,1,5,0
 USC,Big Ten,5,3,5.88,5,1,1,0,2,0,5,0
-USC Upstate,Big South,221,160,-2.88,0,1,0,0,0,1,7,2
-UT Arlington,UAC,215,221,-4.27,0,1,0,0,0,2,4,3
-UT Rio Grande Valley,Southland,273,315,-7.18,0,2,0,2,0,1,2,6
-Utah,Big 12,45,70,-0.48,0,3,0,1,0,0,9,0
-Utah St.,Pac-12,276,326,-7.62,0,4,0,1,0,0,2,7
-Utah Tech,Big Sky,333,310,-6.87,0,0,0,1,0,1,2,6
-Utah Valley,Big West,183,171,-3.11,0,1,0,1,0,0,5,3
-UTEP,Mountain West,218,206,-3.90,0,0,0,0,0,2,7,3
-UTSA,American,118,146,-2.61,0,2,0,1,1,1,4,2
-Valparaiso,MVC,281,345,-8.58,0,1,0,2,0,1,1,7
-Vanderbilt,SEC,17,37,1.03,0,2,0,0,3,0,9,0
-VCU,Atlantic 10,164,144,-2.59,0,2,0,1,0,0,7,2
-Vermont,America East,181,127,-2.13,0,1,0,1,0,1,7,1
-Villanova,Big East,67,64,-0.16,1,2,1,2,2,1,4,1
-Virginia,ACC,54,92,-1.14,0,3,0,0,2,1,7,1
-Virginia Tech,ACC,23,11,3.31,3,0,0,0,1,0,10,0
-Wagner,NEC,363,323,-7.47,0,1,0,3,0,1,0,5
-Wake Forest,ACC,121,151,-2.76,0,2,0,1,1,1,7,2
-Washington,Big Ten,16,25,1.58,1,1,0,0,0,0,11,0
-Washington St.,Pac-12,134,257,-5.23,0,3,0,1,2,3,3,3
-Weber St.,Big Sky,241,199,-3.77,0,1,0,0,0,1,4,3
-West Florida,ASUN,341,338,-8.12,0,0,0,1,0,0,2,8
-West Georgia,UAC,217,130,-2.16,0,1,0,1,0,1,7,1
-West Virginia,Big 12,29,14,2.62,0,1,4,0,2,0,6,0
-Western Carolina,SoCon,199,114,-1.75,0,1,0,0,0,1,8,1
-Western Illinois,OVC,265,136,-2.33,0,2,0,1,0,0,5,2
-Western Kentucky,CUSA,188,229,-4.45,0,1,0,0,0,1,4,4
-Western Michigan,MAC,223,205,-3.87,0,1,0,0,0,0,4,4
-Wichita St.,American,249,245,-4.92,0,1,0,1,0,1,5,4
-William & Mary,CAA,132,95,-1.20,0,0,0,3,0,0,6,0
-Winthrop,Big South,286,305,-6.73,0,1,0,1,0,1,3,6
-Wisconsin,Big Ten,41,103,-1.33,0,2,0,1,0,1,10,0
-Wofford,SoCon,269,197,-3.73,0,2,0,0,0,1,5,3
-Wright St.,Horizon,289,311,-6.96,0,3,0,0,0,0,1,7
-Wyoming,Mountain West,278,256,-5.16,0,0,0,4,1,1,2,3
-Xavier,Big East,106,170,-3.10,0,0,0,1,2,1,5,3
-Yale,Ivy League,191,188,-3.52,0,0,0,0,0,1,7,3
-Youngstown St.,Horizon,166,185,-3.43,0,1,0,2,0,1,4,2
+USC Upstate,Big South,219,158,-2.86,0,1,0,0,0,1,7,2
+UT Arlington,UAC,215,219,-4.29,0,1,0,0,0,2,4,3
+UT Rio Grande Valley,Southland,275,315,-7.22,0,2,0,2,0,1,2,6
+Utah,Big 12,44,70,-0.36,0,3,0,1,0,0,9,0
+Utah St.,Pac-12,280,323,-7.64,0,4,0,1,0,0,2,7
+Utah Tech,Big Sky,332,307,-6.88,0,0,0,1,0,1,2,6
+Utah Valley,Big West,183,165,-3.10,0,1,0,1,0,1,5,2
+UTEP,Mountain West,216,203,-3.89,0,0,0,0,0,2,7,3
+UTSA,American,120,143,-2.62,0,2,0,1,0,1,5,2
+Valparaiso,MVC,274,350,-9.26,0,1,0,2,0,2,1,7
+Vanderbilt,SEC,17,38,0.98,0,2,0,0,3,0,9,0
+VCU,Atlantic 10,167,141,-2.60,0,2,0,1,0,0,7,2
+Vermont,America East,184,125,-2.16,0,1,0,1,0,1,7,1
+Villanova,Big East,67,64,-0.20,1,2,1,2,2,1,4,1
+Virginia,ACC,55,90,-1.09,0,3,0,0,2,0,8,2
+Virginia Tech,ACC,24,11,3.29,3,0,0,0,1,0,10,0
+Wagner,NEC,363,322,-7.51,0,1,0,3,0,1,0,5
+Wake Forest,ACC,117,147,-2.72,0,2,0,1,1,1,8,2
+Washington,Big Ten,16,26,1.58,1,1,0,0,1,0,10,0
+Washington St.,Pac-12,129,255,-5.20,0,3,0,1,2,3,3,3
+Weber St.,Big Sky,240,197,-3.77,0,1,0,0,0,1,4,3
+West Florida,ASUN,341,336,-8.14,0,0,0,1,0,0,2,8
+West Georgia,UAC,218,126,-2.16,0,1,0,1,0,1,7,1
+West Virginia,Big 12,29,14,2.59,0,1,4,0,2,0,6,0
+Western Carolina,SoCon,202,112,-1.74,0,1,0,0,0,1,8,1
+Western Illinois,OVC,262,131,-2.30,0,2,0,1,0,0,5,2
+Western Kentucky,CUSA,190,226,-4.45,0,1,0,0,0,1,4,4
+Western Michigan,MAC,195,196,-3.73,0,1,0,0,0,0,5,4
+Wichita St.,American,247,242,-4.91,0,1,0,1,0,1,5,4
+William & Mary,CAA,137,100,-1.33,0,0,0,3,0,0,6,0
+Winthrop,Big South,290,302,-6.76,0,1,0,1,0,1,3,6
+Wisconsin,Big Ten,41,96,-1.24,0,2,0,1,0,1,10,0
+Wofford,SoCon,268,195,-3.73,0,2,0,0,0,1,5,3
+Wright St.,Horizon,287,310,-6.97,0,3,0,0,0,0,1,7
+Wyoming,Mountain West,296,276,-6.18,0,0,0,4,1,1,2,4
+Xavier,Big East,103,164,-3.09,0,0,0,1,2,1,5,3
+Yale,Ivy League,193,181,-3.51,0,0,0,0,0,1,7,3
+Youngstown St.,Horizon,161,175,-3.29,0,1,0,2,0,1,4,2
