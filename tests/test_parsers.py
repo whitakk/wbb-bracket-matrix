@@ -666,7 +666,7 @@ def test_parse_theix_uses_latest_article_and_ocr(monkeypatch):
         raise AssertionError(f"Unexpected image URL: {url}")
 
     monkeypatch.setattr(theix, "_fetch_html", fake_fetch_html)
-    monkeypatch.setattr(theix, "_fetch_image_bytes", fake_fetch_image)
+    monkeypatch.setattr(theix, "_fetch_bytes", fake_fetch_image)
     monkeypatch.setattr(theix, "_ocr_image_text", lambda _: ocr_text)
     monkeypatch.delenv("OPENAI_API_KEY", raising=False)
 
@@ -697,7 +697,7 @@ def test_parse_theix_prefers_openai_when_available(monkeypatch):
 
     monkeypatch.setattr(theix, "_fetch_html", fake_fetch_html)
     monkeypatch.setattr(theix, "_extract_pairs_with_openai", lambda **_: openai_pairs)
-    monkeypatch.setattr(theix, "_fetch_image_bytes", lambda _: (_ for _ in ()).throw(AssertionError("OCR fallback should not run")))
+    monkeypatch.setattr(theix, "_fetch_bytes", lambda _: (_ for _ in ()).throw(AssertionError("OCR fallback should not run")))
     monkeypatch.setenv("OPENAI_API_KEY", "test-key")
 
     result = theix.parse_the_ix(

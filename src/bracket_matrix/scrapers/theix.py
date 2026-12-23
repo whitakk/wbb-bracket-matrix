@@ -4,11 +4,14 @@ import io
 import json
 import os
 import re
-from collections import Counter
-from urllib.parse import urljoin
+from collections import Counter, defaultdict
+from urllib.parse import urljoin, urlsplit
 
 import requests
+from bs4 import BeautifulSoup
+from pypdf import PdfReader
 
+from bracket_matrix.normalize import normalize_team_name
 from bracket_matrix.scrapers.common import (
     extract_out_teams,
     find_updated_date_raw,
@@ -26,6 +29,7 @@ DEFAULT_OPENAI_MODEL = "gpt-4.1"
 OPENAI_FALLBACK_MODELS = ["gpt-4.1", "gpt-4o", "gpt-4o-mini"]
 MIN_ROWS_REQUIRED = 64
 MAX_ROWS_ALLOWED = 76
+REGION_SEEDS = (1, 16, 8, 9, 5, 12, 4, 13, 6, 11, 3, 14, 7, 10, 2, 15)
 TEAM_NAME_PATTERN = re.compile(r"^[A-Za-z][A-Za-z&'().\-\s]{1,45}$")
 
 
@@ -35,10 +39,88 @@ def _fetch_html(url: str) -> str:
     return response.text
 
 
-def _fetch_image_bytes(url: str) -> bytes:
+def _fetch_bytes(url: str) -> bytes:
     response = requests.get(url, timeout=DEFAULT_TIMEOUT_SECONDS, headers={"User-Agent": DEFAULT_USER_AGENT})
     response.raise_for_status()
     return response.content
+
+
+def _bracket_pdf_url(soup: BeautifulSoup, article_url: str) -> str:
+    article = soup.select_one("article") or soup
+    for node in article.select("object[data], iframe[src], embed[src], a[href]"):
+        src = node.get("data") or node.get("src") or node.get("href")
+        url = urljoin(article_url, src)
+        path = urlsplit(url).path.lower()
+        if path.endswith(".pdf") and ("bracket" in path or "bracket" in node.get_text().lower()):
+            return url
+    return ""
+
+
+def _pdf_pairs(data: bytes) -> list[tuple[int, str, bool]]:
+    """Read the two outer columns and the separate opening-round key."""
+    page = PdfReader(io.BytesIO(data)).pages[0]
+    columns: list[dict[float, list[tuple[float, str]]]] = [defaultdict(list), defaultdict(list)]
+    opening: list[tuple[int, str, str]] = []
+
+    def collect(text, cm, tm, font, size):
+        if not text.strip():
+            return
+        # PDF text origins are relative to the current graphics transform.
+        x = tm[4] * cm[0] + tm[5] * cm[2] + cm[4]
+        y = tm[4] * cm[1] + tm[5] * cm[3] + cm[5]
+        position = (x - page.mediabox.left) / page.mediabox.width
+        text = text.strip().replace("’", "'")
+        # Team labels start at ~3% and ~90% of page width. Host cities sit
+        # farther inside, at ~12% and ~82%, and must not become team names.
+        if 0.10 <= position <= 0.88:
+            match = re.fullmatch(r"(1[0-6]|[1-9])\.\s*(.+?)\s+vs\.?\s+(.+)", text, re.I)
+            if match:
+                opening.append((int(match[1]), match[2], match[3]))
+            return
+        column = columns[0 if position < 0.10 else 1]
+        column[round(y, 1)].append((x, text))
+
+    page.extract_text(visitor_text=collect)
+    pairs: list[tuple[int, str, bool]] = []
+    split_slots = Counter()
+    for column in columns:
+        if len(column) != 32:
+            raise RuntimeError(f"The IX PDF expected 32 slots per side, found {len(column)}")
+        # The seed numbers are artwork. Each side contains two regions in standard order.
+        for seed, y in zip(REGION_SEEDS * 2, sorted(column, reverse=True), strict=True):
+            # The embedded font sometimes encodes the fi ligature as a separate '!'.
+            label = "".join("fi" if part == "!" else part for _, part in sorted(column[y]))
+            if "/" in label:
+                split_slots[seed] += 1
+            else:
+                pairs.append((seed, label, False))
+
+    # The key spells out both teams more fully than the slash-separated slots.
+    if len(opening) != 12 or Counter(seed for seed, _, _ in opening) != split_slots:
+        raise RuntimeError("The IX PDF opening-round games do not match the bracket slots")
+    for seed, first, second in opening:
+        pairs.extend([(seed, first, True), (seed, second, True)])
+    if len({normalize_team_name(team) for _, team, _ in pairs}) != MAX_ROWS_ALLOWED:
+        raise RuntimeError("The IX PDF must contain 76 distinct teams")
+    _validate_bracket_quality(pairs)
+    return pairs
+
+
+def _bubble_pairs(soup: BeautifulSoup) -> list[tuple[str, str, bool]]:
+    pairs = []
+    article = soup.select_one("article") or soup
+    for heading in article.select("p, h2, h3, h4"):
+        match = re.fullmatch(r"(first|next) four out\s*:?", heading.get_text(" ", strip=True), re.I)
+        if not match:
+            continue
+        block = heading.find_next_sibling()
+        if block is None:
+            continue
+        teams = block.get_text("\n", strip=True).splitlines()
+        if len(teams) == 4:
+            marker = "FFO" if match[1].lower() == "first" else "NFO"
+            pairs.extend((marker, team.replace("’", "'"), False) for team in teams)
+    return pairs
 
 
 def _find_latest_article_url(category_html: str, category_url: str) -> str:
@@ -426,21 +508,7 @@ def _validate_bracket_quality(pairs: list[tuple[int, str, bool]]) -> None:
             raise RuntimeError(f"The IX parser returned too few teams for seed {seed}")
 
 
-def parse_the_ix(
-    *,
-    source_key: str,
-    source_name: str,
-    source_url: str,
-    html: str,
-    scraped_at_iso: str,
-) -> ScrapeResult:
-    latest_article_url = _find_latest_article_url(html, source_url)
-    if not latest_article_url:
-        raise RuntimeError("Unable to find latest The IX bracketology article URL")
-
-    article_html = _fetch_html(latest_article_url)
-    article_soup = to_soup(article_html)
-    expected_rows = MAX_ROWS_ALLOWED if re.search(r"\b76[-\s]team", article_soup.get_text(" ", strip=True), re.IGNORECASE) else MIN_ROWS_REQUIRED
+def _image_pairs(article_html: str, latest_article_url: str, expected_rows: int) -> list[tuple[int, str, bool]]:
     image_urls = _find_primary_image_urls(article_html, latest_article_url)
     if not image_urls:
         raise RuntimeError("Unable to find bracket image URL in latest The IX article")
@@ -473,7 +541,7 @@ def parse_the_ix(
                 continue
 
     if len(pairs) < expected_rows:
-        image_bytes = _fetch_image_bytes(image_url)
+        image_bytes = _fetch_bytes(image_url)
         ocr_text = _ocr_image_text(image_bytes)
         ocr_pairs = _extract_pairs_from_ocr_text(ocr_text)
         if len(ocr_pairs) > len(pairs):
@@ -483,9 +551,32 @@ def parse_the_ix(
         raise RuntimeError("The IX parser returned too few seed/team rows")
 
     _validate_bracket_quality(pairs)
+    return pairs
 
-    out_pairs = extract_out_teams(article_soup)
-    pairs.extend(out_pairs)
+
+def parse_the_ix(
+    *,
+    source_key: str,
+    source_name: str,
+    source_url: str,
+    html: str,
+    scraped_at_iso: str,
+) -> ScrapeResult:
+    latest_article_url = _find_latest_article_url(html, source_url)
+    if not latest_article_url:
+        raise RuntimeError("Unable to find latest The IX bracketology article URL")
+
+    article_html = _fetch_html(latest_article_url)
+    article_soup = to_soup(article_html)
+    pdf_url = _bracket_pdf_url(article_soup, latest_article_url)
+    if pdf_url:
+        pairs = _pdf_pairs(_fetch_bytes(pdf_url))
+        field = {normalize_team_name(team) for _, team, _ in pairs}
+        out_pairs = [row for row in _bubble_pairs(article_soup) if normalize_team_name(row[1]) not in field]
+    else:
+        expanded = re.search(r"\b76[-\s]team", article_soup.get_text(" ", strip=True), re.IGNORECASE)
+        pairs = _image_pairs(article_html, latest_article_url, MAX_ROWS_ALLOWED if expanded else MIN_ROWS_REQUIRED)
+        out_pairs = extract_out_teams(article_soup)
 
     updated_raw = find_updated_date_raw(article_soup)
     updated_iso = parse_datetime_iso(updated_raw)
@@ -497,6 +588,6 @@ def parse_the_ix(
         source_updated_at_raw=updated_raw,
         source_updated_at_iso=updated_iso,
         scraped_at_iso=scraped_at_iso,
-        pairs=pairs,
+        pairs=[*pairs, *out_pairs],
     )
     return ScrapeResult(rows=rows, updated_at_raw=updated_raw, updated_at_iso=updated_iso)
