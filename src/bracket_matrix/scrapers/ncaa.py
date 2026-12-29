@@ -1,10 +1,10 @@
 from __future__ import annotations
 
 import re
-from html import unescape
-from urllib.parse import parse_qs, urljoin, urlparse
+from urllib.parse import urljoin, urlparse
 
 import requests
+from bs4 import BeautifulSoup
 
 from bracket_matrix.scrapers.common import (
     extract_seed_team_pairs,
@@ -15,7 +15,7 @@ from bracket_matrix.scrapers.common import (
     split_team_group,
     to_soup,
 )
-from bracket_matrix.types import ScrapeResult
+from bracket_matrix.types import OutSeedMarker, ScrapeResult
 
 
 DEFAULT_TIMEOUT_SECONDS = 20
@@ -30,48 +30,29 @@ def _fetch_html_response(url: str) -> tuple[str, str]:
 
 def _is_ncaa_article_url(url: str) -> bool:
     parsed = urlparse(url)
-    host = parsed.netloc.lower()
-    path = parsed.path.lower()
-    if not host.endswith("ncaa.com"):
-        return False
-    return "/news/" in path and "/basketball-women/" in path and "/article/" in path
+    return (
+        parsed.scheme == "https"
+        and parsed.netloc.lower() in {"ncaa.com", "www.ncaa.com"}
+        and parsed.path.startswith("/news/basketball-women/article/")
+    )
 
 
-def _decode_google_result_href(href: str, search_url: str) -> str:
-    cleaned = normalize_ws(href)
-    if not cleaned:
-        return ""
-
-    if cleaned.startswith("/"):
-        cleaned = urljoin(search_url, cleaned)
-
-    parsed = urlparse(cleaned)
-    if parsed.netloc.lower().endswith("google.com") and parsed.path == "/url":
-        target = parse_qs(parsed.query).get("q", [""])[0]
-        return normalize_ws(unescape(target))
-
-    if parsed.scheme in {"http", "https"}:
-        return normalize_ws(unescape(cleaned))
-
-    return ""
-
-
-def _find_first_ncaa_article_url(search_html: str, search_url: str) -> str:
-    soup = to_soup(search_html)
+def _find_latest_ncaa_article_url(soup: BeautifulSoup, homepage_url: str) -> str:
+    latest_date = ""
+    latest_url = ""
     for anchor in soup.select("a[href]"):
-        href = normalize_ws(anchor.get("href", ""))
-        if not href:
+        url = urljoin(homepage_url, anchor["href"])
+        if not _is_ncaa_article_url(url):
             continue
-        resolved = _decode_google_result_href(href, search_url)
-        if resolved and _is_ncaa_article_url(resolved):
-            return resolved
-
-    for candidate in re.findall(r"https?://www\.ncaa\.com/news/basketball-women/article/[^\"'\s<]+", search_html):
-        resolved = normalize_ws(unescape(candidate))
-        if _is_ncaa_article_url(resolved):
-            return resolved
-
-    return ""
+        article_date = _infer_updated_date_raw_from_article_url(url)
+        if article_date <= latest_date:
+            continue
+        path = urlparse(url).path.replace("-", " ")
+        title = f"{anchor.get('data-tile-title', '')} {anchor.get_text(' ', strip=True)}"
+        if re.search(r"\bbracket(?:ology|\s+(?:predictions?|projections?))\b", f"{path} {title}", re.I):
+            latest_date = article_date
+            latest_url = url
+    return latest_url
 
 
 def _looks_like_team_name(team: str) -> bool:
@@ -173,7 +154,25 @@ def _extract_pairs_from_bracket_table(soup) -> list[tuple[int, str, bool]]:
     return list(deduped.values())
 
 
-def _find_updated_date_raw(soup) -> str:
+def _extract_bubble_pairs(soup: BeautifulSoup) -> list[tuple[OutSeedMarker, str, bool]]:
+    # NCAA puts "Last four in" and "Last four out" on separate lines of one paragraph.
+    pairs: list[tuple[OutSeedMarker, str, bool]] = []
+    article = soup.select_one("article") or soup
+    for paragraph in article.select("p"):
+        for br in paragraph.select("br"):
+            br.replace_with("|")
+        for line in paragraph.get_text(" ", strip=True).split("|"):
+            match = re.fullmatch(r"(last|first|next)\s*(?:four|4)\s*out\s*[:–-]\s*(.+)", normalize_ws(line), re.I)
+            if not match:
+                continue
+            marker: OutSeedMarker = "NFO" if match[1].lower() == "next" else "FFO"
+            teams = split_team_group(match[2].rstrip("."))
+            if len(teams) == 4 and all(_looks_like_team_name(team) for team in teams):
+                pairs.extend((marker, team, False) for team in teams)
+    return list(dict.fromkeys(pairs))
+
+
+def _find_updated_date_raw(soup: BeautifulSoup) -> str:
     for selector in [
         "meta[property='article:modified_time']",
         "meta[property='article:published_time']",
@@ -187,11 +186,16 @@ def _find_updated_date_raw(soup) -> str:
         value = normalize_ws(str(node.attrs.get("content", "")))
         if value:
             return value
+    byline = soup.select_one("article .meta h4")
+    if byline:
+        date_text = normalize_ws(byline.get_text(" ", strip=True).split("|")[-1])
+        if parse_datetime_iso(date_text):
+            return date_text
     return find_updated_date_raw(soup)
 
 
 def _infer_updated_date_raw_from_article_url(article_url: str) -> str:
-    match = re.search(r"/article/(\d{4}-\d{2}-\d{2})/", article_url)
+    match = re.search(r"/article/(\d{4}-\d{2}-\d{2})/", urlparse(article_url).path)
     if not match:
         return ""
     return match.group(1)
@@ -205,40 +209,20 @@ def parse_ncaa(
     html: str,
     scraped_at_iso: str,
 ) -> ScrapeResult:
-    provided_html_soup = to_soup(html)
-    canonical_url = normalize_ws(
-        str((provided_html_soup.select_one("link[rel='canonical']") or {}).get("href", ""))
-    )
-
-    resolved_article_url = ""
-    article_html = ""
-
+    soup = to_soup(html)
+    canonical_url = normalize_ws(str((soup.select_one("link[rel='canonical']") or {}).get("href", "")))
     if _is_ncaa_article_url(source_url):
         resolved_article_url = source_url
-        article_html = html
     elif _is_ncaa_article_url(canonical_url):
         resolved_article_url = canonical_url
-        article_html = html
     else:
-        article_url = _find_first_ncaa_article_url(html, source_url)
-        if article_url:
-            resolved_article_url, article_html = _fetch_html_response(article_url)
-        else:
-            parsed_source = urlparse(source_url)
-            query = parse_qs(parsed_source.query).get("q", [""])[0]
-            lucky_url = ""
-            if query:
-                lucky_url = f"https://www.google.com/search?btnI=I&q={query}"
-            if lucky_url:
-                resolved_try, html_try = _fetch_html_response(lucky_url)
-                if _is_ncaa_article_url(resolved_try):
-                    resolved_article_url = resolved_try
-                    article_html = html_try
-
-    if not resolved_article_url or not article_html:
-        return ScrapeResult(rows=[], updated_at_raw="", updated_at_iso="")
-
-    soup = to_soup(article_html)
+        article_url = _find_latest_ncaa_article_url(soup, source_url)
+        if not article_url:
+            return ScrapeResult(rows=[], updated_at_raw="", updated_at_iso="")
+        resolved_article_url, article_html = _fetch_html_response(article_url)
+        if not _is_ncaa_article_url(resolved_article_url):
+            raise RuntimeError("NCAA bracket link redirected away from the article")
+        soup = to_soup(article_html)
 
     pairs = _extract_pairs_from_bracket_table(soup)
     if not pairs:
@@ -260,6 +244,6 @@ def parse_ncaa(
         source_updated_at_raw=updated_at_raw,
         source_updated_at_iso=updated_at_iso,
         scraped_at_iso=scraped_at_iso,
-        pairs=pairs,
+        pairs=[*pairs, *_extract_bubble_pairs(soup)],
     )
     return ScrapeResult(rows=rows, updated_at_raw=updated_at_raw, updated_at_iso=updated_at_iso)

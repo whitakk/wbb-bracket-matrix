@@ -357,38 +357,59 @@ def test_parse_usatoday_skips_when_no_bracketology_link_found():
     assert result.updated_at_iso == ""
 
 
-def test_ncaa_finds_first_article_url_from_google_results():
-    url = ncaa._find_first_ncaa_article_url(
-        _read("ncaa_google_results.html"),
-        "https://www.google.com/search?q=allintitle%3A+women%27s+%22bracket+predictions%22+site%3Ancaa.com&as_qdr=all",
+NCAA_HOME = "https://www.ncaa.com/sports/basketball-women/d1"
+NCAA_ARTICLE = (
+    "https://www.ncaa.com/news/basketball-women/article/2026-12-22/"
+    "south-carolina-michigan-lead-first-march-madness-womens-bracket-predictions"
+)
+
+
+def test_ncaa_discovers_latest_womens_bracket_and_uses_byline_date(monkeypatch):
+    def fetch_article(url: str) -> tuple[str, str]:
+        assert url == NCAA_ARTICLE
+        return url, _read("ncaa_bracket.html")
+
+    monkeypatch.setattr(ncaa, "_fetch_html_response", fetch_article)
+    result = ncaa.parse_ncaa(
+        source_key="ncaa",
+        source_name="NCAA",
+        source_url=NCAA_HOME,
+        html=_read("ncaa_homepage.html"),
+        scraped_at_iso="2026-12-29T00:00:00+00:00",
     )
 
-    assert (
-        url
-        == "https://www.ncaa.com/news/basketball-women/article/2026-03-10/"
-        "2026-march-madness-womens-basketball-bracket-predictions-days-selection-sunday"
-    )
+    assert result.updated_at_iso == "2026-12-23T00:00:00+00:00"
+    assert len(result.rows) == 16
+    assert all(row.source_url == NCAA_ARTICLE for row in result.rows)
+    assert sum(row.is_play_in for row in result.rows) == 8
+    assert [row.team_raw for row in result.rows if row.seed == "FFO"] == [
+        "Pitt", "Virginia", "Kansas State", "Georgia"
+    ]
 
 
-def test_parse_ncaa_uses_google_first_result_and_parses_rows(monkeypatch):
-    search_html = _read("ncaa_google_results.html")
+def test_ncaa_recognizes_bracket_title_when_slug_is_generic():
+    url = "https://www.ncaa.com/news/basketball-women/article/2027-01-05/january-update"
+    soup = to_soup(f'<a href="{url}" data-tile-title="January bracket projections">Read more</a>')
+    assert ncaa._find_latest_ncaa_article_url(soup, NCAA_HOME) == url
+
+
+def test_ncaa_ignores_unrelated_womens_articles():
+    soup = to_soup('<a href="/news/basketball-women/article/2027-01-01/bracket-schedule">Bracket dates</a>')
+    assert ncaa._find_latest_ncaa_article_url(soup, NCAA_HOME) == ""
+
+
+def test_parse_ncaa_accepts_direct_article_and_parses_rows():
     article_html = _read("ncaa_article.html")
     resolved_url = (
         "https://www.ncaa.com/news/basketball-women/article/2026-03-10/"
         "2026-march-madness-womens-basketball-bracket-predictions-days-selection-sunday"
     )
 
-    def fake_fetch_html_response(url: str) -> tuple[str, str]:
-        assert url == resolved_url
-        return resolved_url, article_html
-
-    monkeypatch.setattr(ncaa, "_fetch_html_response", fake_fetch_html_response)
-
     result = ncaa.parse_ncaa(
         source_key="ncaa",
         source_name="NCAA",
-        source_url="https://www.google.com/search?q=allintitle%3A+women%27s+%22bracket+predictions%22+site%3Ancaa.com&as_qdr=all",
-        html=search_html,
+        source_url=resolved_url,
+        html=article_html,
         scraped_at_iso="2026-03-10T20:00:00+00:00",
     )
 
@@ -402,8 +423,7 @@ def test_parse_ncaa_uses_google_first_result_and_parses_rows(monkeypatch):
     assert result.updated_at_iso.startswith("2026-03-10T14:15:00")
 
 
-def test_ncaa_extracts_projection_table_and_ignores_other_tables(monkeypatch):
-    search_html = _read("ncaa_google_results.html")
+def test_ncaa_extracts_projection_table_and_ignores_other_tables():
     resolved_url = (
         "https://www.ncaa.com/news/basketball-women/article/2026-03-10/"
         "2026-march-madness-womens-basketball-bracket-predictions-days-selection-sunday"
@@ -428,17 +448,11 @@ def test_ncaa_extracts_projection_table_and_ignores_other_tables(monkeypatch):
     </html>
     """
 
-    def fake_fetch_html_response(url: str) -> tuple[str, str]:
-        assert url == resolved_url
-        return resolved_url, article_html
-
-    monkeypatch.setattr(ncaa, "_fetch_html_response", fake_fetch_html_response)
-
     result = ncaa.parse_ncaa(
         source_key="ncaa",
         source_name="NCAA",
-        source_url="https://www.google.com/search?q=allintitle%3A+women%27s+%22bracket+predictions%22+site%3Ancaa.com&as_qdr=all",
-        html=search_html,
+        source_url=resolved_url,
+        html=article_html,
         scraped_at_iso="2026-03-10T20:00:00+00:00",
     )
 
