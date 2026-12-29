@@ -3,7 +3,7 @@ from __future__ import annotations
 import os
 from dataclasses import asdict
 from pathlib import Path
-from typing import Callable
+from typing import Any, Callable
 
 from bracket_matrix.analytics import (
     BART_POWER_URL,
@@ -243,6 +243,16 @@ def _load_previous_latest_meta_by_source(paths: PipelinePaths) -> dict[str, dict
     return meta_by_source
 
 
+def _validate_projection(rows: list[SourceProjectionRow], updated_iso: str, settings: dict[str, Any]) -> None:
+    if not rows:
+        raise SourceUnavailable("No projection rows found; page may be blocked or not yet updated")
+    validate_update_date(updated_iso, settings)
+    expected_count = settings.get("tournament_field_size")
+    field_count = sum(isinstance(row.seed, int) for row in rows)
+    if expected_count and field_count != int(expected_count):
+        raise SourceUnavailable(f"Expected {expected_count} field teams, found {field_count}")
+
+
 def run_scrape(
     *,
     paths: PipelinePaths | None = None,
@@ -337,38 +347,38 @@ def run_scrape(
                     updated_at_raw = result_pw.updated_at_raw
                     updated_at_iso = result_pw.updated_at_iso
 
-            requires_newer_version = bool(source.get("require_newer_than_previous", False))
-            previous_meta = previous_meta_by_source.get(source_key, {})
-            previous_updated_iso = normalize_ws(str(previous_meta.get("source_updated_at_iso", "")))
-            current_updated_iso = normalize_ws(updated_at_iso)
-
-            if requires_newer_version and previous_updated_iso:
-                is_newer = bool(current_updated_iso) and current_updated_iso > previous_updated_iso
-                if not is_newer:
-                    print(
-                        f"[scrape] {source_key} unchanged; keeping previous rows "
-                        f"({previous_updated_iso} >= {current_updated_iso or 'missing'})"
-                    )
-                    source_rows = previous_rows_by_source.get(source_key, [])
-                    updated_at_raw = str(previous_meta.get("source_updated_at_raw", ""))
-                    updated_at_iso = previous_updated_iso
-            validate_update_date(updated_at_iso, settings)
-            if not source_rows:
-                raise SourceUnavailable("No projection rows found; page may be blocked or not yet updated")
-            expected_count = settings.get("tournament_field_size")
-            field_count = sum(isinstance(row.seed, int) for row in source_rows)
-            if expected_count and field_count != int(expected_count):
-                raise SourceUnavailable(f"Expected {expected_count} field teams, found {field_count}")
+            _validate_projection(source_rows, updated_at_iso, settings)
         except SourceUnavailable as exc:
             status = "unavailable"
             error_message = str(exc)
             source_rows = []
-            print(f"[scrape] {source_key} unavailable: {error_message}")
         except Exception as exc:  # noqa: BLE001
             status = "error"
             error_message = str(exc)
             source_rows = []
-            print(f"[scrape] {source_key} error: {error_message}")
+
+        # A bracket may roll off a news page before its successor is published.
+        if source.get("enabled", True) and source.get("require_newer_than_previous", False):
+            previous_rows = previous_rows_by_source.get(source_key, [])
+            previous_meta = previous_meta_by_source.get(source_key, {})
+            previous_iso = previous_meta.get("source_updated_at_iso", "")
+            if previous_rows and previous_iso and (not source_rows or updated_at_iso <= previous_iso):
+                try:
+                    _validate_projection(previous_rows, previous_iso, settings)
+                except SourceUnavailable:
+                    pass
+                else:
+                    if error_message:
+                        error_message = f"Keeping previous bracket. {error_message}"
+                    source_rows = previous_rows
+                    updated_at_raw = previous_meta.get("source_updated_at_raw", "")
+                    updated_at_iso = previous_iso
+                    status = "ok"
+            if source_rows:
+                source_url = source_rows[0].source_url
+
+        if error_message:
+            print(f"[scrape] {source_key} {status}: {error_message}")
 
         all_rows.extend(_serialize_row(row) for row in source_rows)
         all_meta.append(

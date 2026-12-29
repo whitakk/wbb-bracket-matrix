@@ -18,9 +18,7 @@
     {
       "source_key": "ncaa",
       "source_name": "NCAA",
-      "source_url": "",
-      "enabled": false,
-      "disabled_reason": "Awaiting a verified 2027 bracket predictions article URL",
+      "source_url": "https://www.ncaa.com/sports/basketball-women/d1",
       "parser": "ncaa",
       "use_playwright_fallback": false,
       "require_newer_than_previous": true

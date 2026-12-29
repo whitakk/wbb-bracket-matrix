@@ -49,10 +49,9 @@
 ## Manual Source Maintenance
 - `the_athletic` may require manual HTML capture when blocked: save latest article HTML to
   `data/manual/2026-27/the_athletic_latest.html`, then run `scrape`, `build`, and `publish`.
-- `ncaa` currently uses a direct manual article URL in `config/sources.json` (Google discovery is
-  not reliable in automation). Update the `ncaa` `source_url` to the newest NCAA article when it
-  drops, then run `python -m bracket_matrix scrape`, `python -m bracket_matrix build`, and
-  `python -m bracket_matrix publish`.
+- `ncaa` discovers bracket prediction articles from the NCAA women's basketball homepage in
+  `config/sources.json`. Use a direct article URL only for a manual override. Check the source
+  status details if the scraper keeps the previous bracket.
 - For `ncaa`, expect `76` seeded rows (plus any bubble rows) for 2026–27 after `scrape`; if not, inspect source table format drift.
 
 ## Current Pipeline Behavior Notes

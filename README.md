@@ -23,6 +23,7 @@ At rollover, update settings, source article URLs/manual capture paths, and refr
 ## Sources
 - Her Hoop Stats: <https://herhoopstats.com/bracketology/>
 - ESPN: <https://www.espn.com/espn/feature/story/_/id/30423107/ncaa-women-bracketology-2027-women-college-basketball-projections>
+- NCAA: <https://www.ncaa.com/sports/basketball-women/d1>
 - College Sports Madness: <https://www.collegesportsmadness.com/womens-basketball/bracketology>
 - The IX: <https://www.theixsports.com/category/the-ix-basketball-newsroom/ncaa-basketball/bracketology/>
 - CBS Sports: <https://www.cbssports.com/womens-college-basketball/>
@@ -135,23 +136,14 @@ python -m bracket_matrix publish
 ```
 
 ### NCAA (`ncaa`)
-`ncaa` is disabled pending a verified 2027 article. It uses a direct article URL in
-`config/sources.json` (`source_key: ncaa`) because
-Google result pages are bot-protected and can be unreliable in automation.
+The scraper checks the NCAA Division I women's basketball homepage for dated bracket
+prediction articles and follows the newest matching link. The source table links to the
+article. A direct article URL in `config/sources.json` also works as a manual override.
 
-When NCAA posts a new bracket predictions article:
-1. Set the `ncaa` `source_url` to the new NCAA article URL and set `enabled` to `true`.
-2. Run:
-
-```bash
-python -m bracket_matrix scrape
-python -m bracket_matrix build
-python -m bracket_matrix publish
-```
-
-Quick validation after scrape:
-- `ncaa` should usually produce `76` seeded rows (plus any bubble teams) in `data/latest/2026-27/source_rows_latest.csv`.
-- If a new URL is not newer than the previously captured NCAA update time, prior NCAA rows are kept.
+The 2026–27 bracket should have 76 seeded teams. NCAA's “Last four out” are recorded as
+`FFO`. If the story leaves the homepage, a request fails, or a new field is incomplete,
+the scraper keeps the previous complete, current-season bracket and reports the reason
+in the source details. Check the article byline and table format if the date stops advancing.
 
 Optional env vars for `run-all` Athletic update notifications:
 - `BRACKET_MATRIX_CHECK_ATHLETIC_USE_PLAYWRIGHT` (`true`/`false` for tag page fetch mode)
